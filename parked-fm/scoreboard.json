@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28 01:37 UTC",
+  "updated": "2026-11-29 11:14 UTC",
   "names": {
     "gemini": "Nano Banana",
     "openai": "ChatGPT",
@@ -8,7 +8,7 @@
   "board": {
     "all": {
       "gemini": {
-        "videos": 41,
+        "videos": 42,
         "counted": 41,
         "avg_views": 3
       },
@@ -25,7 +25,7 @@
     },
     "music": {
       "gemini": {
-        "videos": 35,
+        "videos": 36,
         "counted": 35,
         "avg_views": 2
       },
@@ -59,11 +59,11 @@
     }
   },
   "channel": {
-    "date": "2026-11-28",
+    "date": "2026-11-29",
     "subscribers": 2,
-    "views": 1194,
-    "videos": 137,
-    "watch_hours": 32.2
+    "views": 1198,
+    "videos": 140,
+    "watch_hours": 32.3
   },
   "goals": {
     "fan_funding": {
@@ -306,16 +306,36 @@
       "views": 1194,
       "videos": 137,
       "watch_hours": 32.2
+    },
+    {
+      "date": "2026-11-29",
+      "subscribers": 2,
+      "views": 1198,
+      "videos": 140,
+      "watch_hours": 32.3
     }
   ],
   "videos": [
+    {
+      "date": "2026-11-29",
+      "title": "Late Night Crypto Trading Music \ud83d\udcca Deep Focus Beats for Coding & Stock Analysis | AMG One",
+      "maker": "gemini",
+      "kind": "music",
+      "youtube": "5mF-0DX3y5s",
+      "views": null,
+      "likes": null,
+      "short_views": null,
+      "short2_views": null,
+      "subscribers": 0,
+      "public": false
+    },
     {
       "date": "2026-11-28",
       "title": "Millionaire Mindset Study Ambience \ud83c\udfce\ufe0f 3-Hour Lofi Beats for Grinding & Deep Work | GT-R Nismo",
       "maker": "gemini",
       "kind": "music",
       "youtube": "zzfPo8vh42Q",
-      "views": 0,
+      "views": 1,
       "likes": 0,
       "short_views": 0,
       "short2_views": 0,
@@ -705,7 +725,7 @@
       "maker": "gemini",
       "kind": "music",
       "youtube": "WwOg3Ezqdbk",
-      "views": 4,
+      "views": 7,
       "likes": 0,
       "short_views": 12,
       "short2_views": 7,
@@ -731,7 +751,7 @@
       "maker": "gemini",
       "kind": "music",
       "youtube": "RdUBBfpHW4A",
-      "views": 28,
+      "views": 29,
       "likes": 1,
       "short_views": 13,
       "short2_views": 3,
