@@ -910,5 +910,36 @@
     "youtube": "tqYT34lxdTg",
     "short": "6grZiwT6YWY",
     "short2": "qgbnJzDJYso"
+  },
+  {
+    "date": "2026-11-29",
+    "photo": "2026-11-29-plymouth-barracuda.webp",
+    "recipe": "lofi",
+    "grade": "none",
+    "title": "Deep Work Music \u2013 Mindset | Plymouth Barracuda Night Studio | 2 Hours",
+    "tag": "ceo-2026-11-29",
+    "car": "1970 Plymouth Barracuda",
+    "color": "gunmetal grey",
+    "scene": "studio_forest_night",
+    "maker": "gemini",
+    "music_style": "lofi_beats",
+    "music_lead": "felt piano",
+    "music_tempo": "upbeat",
+    "room": "studio",
+    "title_style": "deep_work",
+    "thumb_style": "word",
+    "word": "Mindset",
+    "statement": "You're not behind. You're building.",
+    "character": null,
+    "songs": [
+      "Hazy Skyline",
+      "Silver Glow",
+      "Second Overpass",
+      "Idle Shift",
+      "Neon Coffee",
+      "Night Lane",
+      "Winter Glow",
+      "Long Radio"
+    ]
   }
 ]
