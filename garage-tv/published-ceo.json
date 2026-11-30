@@ -944,5 +944,36 @@
     "youtube": "RcdEDGUs7A0",
     "short": "xcfc7Fl316k",
     "short2": "5cWPaJZySCY"
+  },
+  {
+    "date": "2026-11-30",
+    "photo": "2026-11-30-rolls-royce-spectre.webp",
+    "recipe": "lofi",
+    "grade": "none",
+    "title": "Deep Work Music \u2013 Overdrive | Rolls-Royce Spectre Night Studio | 2 Hours",
+    "tag": "ceo-2026-11-30",
+    "car": "Rolls-Royce Spectre",
+    "color": "rosso red",
+    "scene": "studio_rain_night",
+    "maker": "gemini",
+    "music_style": "deep_focus",
+    "music_lead": "warm synth pluck",
+    "music_tempo": "upbeat",
+    "room": "studio",
+    "title_style": "deep_work",
+    "thumb_style": "word",
+    "word": "Overdrive",
+    "statement": "The garage is quiet. Your goals aren't.",
+    "character": null,
+    "songs": [
+      "Empty Overpass",
+      "Winter Asphalt",
+      "Winter Shift",
+      "Empty Glow",
+      "Silver Parking",
+      "Silver Engine",
+      "Second Shift",
+      "Soft Window"
+    ]
   }
 ]
