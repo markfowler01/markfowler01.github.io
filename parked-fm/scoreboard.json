@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29 11:14 UTC",
+  "updated": "2026-11-30 11:28 UTC",
   "names": {
     "gemini": "Nano Banana",
     "openai": "ChatGPT",
@@ -8,8 +8,8 @@
   "board": {
     "all": {
       "gemini": {
-        "videos": 42,
-        "counted": 41,
+        "videos": 43,
+        "counted": 42,
         "avg_views": 3
       },
       "openai": {
@@ -25,8 +25,8 @@
     },
     "music": {
       "gemini": {
-        "videos": 36,
-        "counted": 35,
+        "videos": 37,
+        "counted": 36,
         "avg_views": 2
       },
       "openai": {
@@ -59,10 +59,10 @@
     }
   },
   "channel": {
-    "date": "2026-11-29",
+    "date": "2026-11-30",
     "subscribers": 2,
-    "views": 1198,
-    "videos": 140,
+    "views": 1203,
+    "videos": 143,
     "watch_hours": 32.3
   },
   "goals": {
@@ -313,15 +313,22 @@
       "views": 1198,
       "videos": 140,
       "watch_hours": 32.3
+    },
+    {
+      "date": "2026-11-30",
+      "subscribers": 2,
+      "views": 1203,
+      "videos": 143,
+      "watch_hours": 32.3
     }
   ],
   "videos": [
     {
-      "date": "2026-11-29",
-      "title": "Late Night Crypto Trading Music \ud83d\udcca Deep Focus Beats for Coding & Stock Analysis | AMG One",
+      "date": "2026-11-30",
+      "title": "Late Night Crypto Trading Music \ud83d\udcca Deep Focus Beats for Coding & Stock Analysis | Maserati MC20",
       "maker": "gemini",
       "kind": "music",
-      "youtube": "5mF-0DX3y5s",
+      "youtube": "A14hIk1aYUc",
       "views": null,
       "likes": null,
       "short_views": null,
@@ -330,12 +337,25 @@
       "public": false
     },
     {
+      "date": "2026-11-29",
+      "title": "Late Night Crypto Trading Music \ud83d\udcca Deep Focus Beats for Coding & Stock Analysis | AMG One",
+      "maker": "gemini",
+      "kind": "music",
+      "youtube": "5mF-0DX3y5s",
+      "views": 0,
+      "likes": 0,
+      "short_views": 0,
+      "short2_views": 0,
+      "subscribers": 0,
+      "public": true
+    },
+    {
       "date": "2026-11-28",
       "title": "Millionaire Mindset Study Ambience \ud83c\udfce\ufe0f 3-Hour Lofi Beats for Grinding & Deep Work | GT-R Nismo",
       "maker": "gemini",
       "kind": "music",
       "youtube": "zzfPo8vh42Q",
-      "views": 1,
+      "views": 0,
       "likes": 0,
       "short_views": 0,
       "short2_views": 0,
@@ -350,7 +370,7 @@
       "youtube": "j0NIHlzRv3E",
       "views": 0,
       "likes": 0,
-      "short_views": 0,
+      "short_views": 1,
       "short2_views": 0,
       "subscribers": 0,
       "public": true
@@ -725,7 +745,7 @@
       "maker": "gemini",
       "kind": "music",
       "youtube": "WwOg3Ezqdbk",
-      "views": 7,
+      "views": 9,
       "likes": 0,
       "short_views": 12,
       "short2_views": 7,
@@ -751,7 +771,7 @@
       "maker": "gemini",
       "kind": "music",
       "youtube": "RdUBBfpHW4A",
-      "views": 29,
+      "views": 30,
       "likes": 1,
       "short_views": 13,
       "short2_views": 3,
