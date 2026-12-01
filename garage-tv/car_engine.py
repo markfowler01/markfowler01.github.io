@@ -231,12 +231,12 @@ STATEMENTS = [
     "The garage is quiet. Your goals aren't.",
 ]
 # How the title is put together (weekly.title_for); never the same style two days running
-TITLE_STYLES = ["scene_first", "hours_first", "use_first", "deep_work", "seo"]
+TITLE_STYLES = ["scene_first", "hours_first", "use_first", "deep_work", "seo", "twins"]
 # Rooms, title styles and thumbnails in use: the Deep Work look since Oct 30 (the Night Studio, a
 # "Deep Work Music – Locked In" title, one glowing word on the thumbnail). Add names back to bring
 # the other rooms and styles back into the rotation.
 ACTIVE_ROOMS = ["studio"]
-ACTIVE_TITLE_STYLES = C["title_styles"]  # PARKED FM: the brief's search titles; CEO Focus: "Deep Work Music – Word"
+ACTIVE_TITLE_STYLES = C["title_styles"]  # LoFi Twins: twin + night + car; CEO Focus: "Deep Work Music – Word"
 ACTIVE_THUMB_STYLES = C["thumb_styles"]  # PARKED FM: the clean photo; CEO Focus: one glowing word
 # Thumbnail layouts (weekly.make_thumbnail): the brand big, or what you'll hear big; learned like the rest
 THUMB_STYLES = ["brand_first", "sound_first", "word", "clean"]
@@ -702,13 +702,13 @@ def sidecar(choice):
             tags=deep_tags + [choice["car"].lower(), short.lower(), series["name"].lower(), ms["name"].lower(),
                               "exotic cars", "supercar", "lofi for work", "focus music"],
             description=(
-                # the brief's description, word for word, for the Night Studio
-                (f"A {hours}-hour deep focus ambient mix specifically curated for day traders, software developers, "
-                 "and late-night grinders who need to lock in maximum concentration. Perfect background audio loop "
-                 "for chart analysis, coding, and deep workspace productivity.\n\n"
-                 f"On screen: {WHO.get(choice.get('character'), '')}a {choice['color']} {choice['car']} in the Night "
-                 f"Studio beside a dual-monitor trading setup. Sound: {ms['words']}, with soft rain on the glass. No "
-                 "talking, no lyrics.\n\n"
+                # the brief's description for the Night Studio, with the day's own scene first (Dec 1) so no two
+                # uploads open with the same words
+                (f"On screen: {WHO.get(choice.get('character'), '')}a {choice['color']} {choice['car']} in the Night "
+                 f"Studio, {sc['words']}. Sound: {ms['words']}. No talking, no lyrics.\n\n"
+                 f"A {hours}-hour deep focus ambient mix for students, software developers, day traders "
+                 "and late-night grinders who need to lock in. Background music for studying, coding, "
+                 "chart analysis and deep work.\n\n"
                  f"Every track is original, made for {C['name']}.\n\n"
                  f"#{C['hashtag']} #deepfocus #tradingmusic #codingmusic #studymusic #lofi #{tag}") if deep and C["brief"] else
                 f"{series['name']}: a {choice['color']} {choice['car']} {where}, {sc['words']}. "

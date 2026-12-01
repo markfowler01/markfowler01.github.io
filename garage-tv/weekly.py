@@ -240,7 +240,8 @@ def title_for(p):
                "deep_work": f"40Hz Deep Work Ambience 📊 {h}-Hour Focus Music for Coding & Stock Analysis",
                "chill_trader": f"Millionaire Mindset Study Ambience 🏎️ {h}-Hour Lofi Beats for Grinding & Deep Work",
                }.get(m.get("music_style"), f"Late Night Deep Focus Music 📊 {h}-Hour Beats for Coding & Trading")
-        styled = {"seo": [f"{seo} | {car}", seo],
+        styled = {"twins": twins_titles(m, car, h),
+                  "seo": [f"{seo} | {car}", seo],
                   "deep_work": [f"Deep Work {kind} – {word} | {car} Night Studio | {h} Hours",
                                 f"Deep Work {kind} – {word} | {car} Night Studio"],
                   "hours_first": [f"{h} Hours of {short} | {mid}"],
@@ -254,6 +255,30 @@ def title_for(p):
         f"{mid} | {h} Hours",
     ]
     return next(t for t in options if len(t) <= 100)
+
+
+# LoFi Twins titles (Dec 1): the three fixed "brief" titles ran on every upload from Nov 2 and views fell to
+# almost nothing, so each title now says who is at the desk, the night outside and the car, worded a
+# different way each day, like the October titles that did best.
+SCENE_MOODS = {"studio_rain_night": ("Rainy Night", "🌧️"), "studio_city_night": ("City Night", "🌃"),
+               "studio_forest_night": ("Forest Night", "🌲"), "studio_snow_night": ("Snowy Night", "❄️"),
+               "studio_2am": ("2 AM", "🌙"), "studio_before_dawn": ("Before Dawn", "🌅")}
+TWINS_WHO = {"kyleighanne": "Kyleighanne", "wyatt": "Wyatt", "twins": "the LoFi Twins"}
+TWINS_USES = ["Beats to Study & Focus", "Chill Beats to Study, Work & Relax", "Hip Hop Beats for Deep Focus",
+              "Cozy Beats for Studying & Coding"]
+
+
+def twins_titles(m, car, h):
+    mood, emoji = SCENE_MOODS.get(m.get("scene"), ("Late Night", "🌙"))
+    who = TWINS_WHO.get(m.get("character"), "the LoFi Twins")
+    owner = who[0].upper() + who[1:] + ("'" if who.endswith("s") else "'s")
+    seed = sum(map(ord, f"{m.get('scene')}{car}{m.get('character')}"))
+    hook = [f"{mood} Lofi with {who} {emoji}", f"Study with {who} {emoji} {mood} Lofi",
+            f"{owner} {mood} Lofi Session {emoji}"][seed % 3]
+    use = TWINS_USES[seed // 3 % len(TWINS_USES)]
+    # kept under 95 characters: YouTube counts some emoji as two
+    return [t for t in (f"{hook} | {car} | {use} | {h} Hours", f"{hook} | {car} | {h} Hours",
+                        f"{hook} | {use} | {h} Hours") if len(t) <= 95] or [f"{hook} | {h} Hours"]
 
 
 def sound_name(p):
