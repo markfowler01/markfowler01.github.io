@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30 11:28 UTC",
+  "updated": "2026-12-01 01:19 UTC",
   "names": {
     "gemini": "Nano Banana",
     "openai": "ChatGPT",
@@ -8,9 +8,9 @@
   "board": {
     "all": {
       "gemini": {
-        "videos": 43,
-        "counted": 42,
-        "avg_views": 3
+        "videos": 44,
+        "counted": 44,
+        "avg_views": 2
       },
       "openai": {
         "videos": 6,
@@ -25,8 +25,8 @@
     },
     "music": {
       "gemini": {
-        "videos": 37,
-        "counted": 36,
+        "videos": 38,
+        "counted": 38,
         "avg_views": 2
       },
       "openai": {
@@ -59,10 +59,10 @@
     }
   },
   "channel": {
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "subscribers": 2,
-    "views": 1203,
-    "videos": 143,
+    "views": 1204,
+    "videos": 146,
     "watch_hours": 32.3
   },
   "goals": {
@@ -320,21 +320,41 @@
       "views": 1203,
       "videos": 143,
       "watch_hours": 32.3
+    },
+    {
+      "date": "2026-12-01",
+      "subscribers": 2,
+      "views": 1204,
+      "videos": 146,
+      "watch_hours": 32.3
     }
   ],
   "videos": [
+    {
+      "date": "2026-12-01",
+      "title": "Millionaire Mindset Study Ambience \ud83c\udfce\ufe0f 3-Hour Lofi Beats for Grinding & Deep Work | AMG G63",
+      "maker": "gemini",
+      "kind": "music",
+      "youtube": "77Ac_WESJpQ",
+      "views": 0,
+      "likes": 0,
+      "short_views": 0,
+      "short2_views": 0,
+      "subscribers": 0,
+      "public": true
+    },
     {
       "date": "2026-11-30",
       "title": "Late Night Crypto Trading Music \ud83d\udcca Deep Focus Beats for Coding & Stock Analysis | Maserati MC20",
       "maker": "gemini",
       "kind": "music",
       "youtube": "A14hIk1aYUc",
-      "views": null,
-      "likes": null,
-      "short_views": null,
-      "short2_views": null,
+      "views": 0,
+      "likes": 0,
+      "short_views": 1,
+      "short2_views": 0,
       "subscribers": 0,
-      "public": false
+      "public": true
     },
     {
       "date": "2026-11-29",
