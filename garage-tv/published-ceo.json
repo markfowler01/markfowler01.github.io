@@ -978,5 +978,36 @@
     "youtube": "4sWybnjroMo",
     "short": "AuyEXOBbSb8",
     "short2": "RW33qeoxBj8"
+  },
+  {
+    "date": "2026-12-01",
+    "photo": "2026-12-01-911-carrera-rs-2-7.webp",
+    "recipe": "lofi",
+    "grade": "none",
+    "title": "Deep Work Music \u2013 Clarity | 911 Carrera RS 2.7 Night Studio | 2 Hours",
+    "tag": "ceo-2026-12-01",
+    "car": "Porsche 911 Carrera RS 2.7",
+    "color": "british racing green",
+    "scene": "studio_2am",
+    "maker": "gemini",
+    "music_style": "lofi_beats",
+    "music_lead": "electric piano",
+    "music_tempo": "upbeat",
+    "room": "studio",
+    "title_style": "deep_work",
+    "thumb_style": "word",
+    "word": "Clarity",
+    "statement": "The first five minutes are the toll. Pay it.",
+    "character": null,
+    "songs": [
+      "Low Rev",
+      "Velvet Parking",
+      "Last Radio",
+      "Late Shift",
+      "Last Hour",
+      "Hazy Coffee",
+      "Rainy Hour",
+      "Amber Radio"
+    ]
   }
 ]
