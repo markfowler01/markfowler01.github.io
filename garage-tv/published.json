@@ -1560,5 +1560,36 @@
     "youtube": "77Ac_WESJpQ",
     "short": "Cyf_6hCrtGU",
     "short2": "moELaPkFsfw"
+  },
+  {
+    "date": "2026-12-02",
+    "photo": "2026-12-02-918-spyder.webp",
+    "recipe": "lofi",
+    "grade": "none",
+    "title": "Study with Wyatt \ud83c\udf05 Before Dawn Lofi | 918 Spyder | Beats to Study & Focus | 3 Hours",
+    "tag": "daily-2026-12-02",
+    "car": "Porsche 918 Spyder",
+    "color": "teal",
+    "scene": "studio_before_dawn",
+    "maker": "gemini",
+    "music_style": "chill_trader",
+    "music_lead": "felt piano",
+    "music_tempo": "slow",
+    "room": "studio",
+    "title_style": "twins",
+    "thumb_style": "clean",
+    "word": "Night Shift",
+    "statement": "Park the distractions.",
+    "character": "wyatt",
+    "songs": [
+      "Rainy Exit",
+      "Quiet Coffee",
+      "Idle Overpass",
+      "Low Glow",
+      "Night Lane",
+      "Wet Gear",
+      "Warm Tunnel",
+      "Quiet Skyline"
+    ]
   }
 ]
