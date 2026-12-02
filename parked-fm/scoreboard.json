@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01 01:19 UTC",
+  "updated": "2026-12-02 07:54 UTC",
   "names": {
     "gemini": "Nano Banana",
     "openai": "ChatGPT",
@@ -8,9 +8,9 @@
   "board": {
     "all": {
       "gemini": {
-        "videos": 44,
+        "videos": 45,
         "counted": 44,
-        "avg_views": 2
+        "avg_views": 3
       },
       "openai": {
         "videos": 6,
@@ -25,7 +25,7 @@
     },
     "music": {
       "gemini": {
-        "videos": 38,
+        "videos": 39,
         "counted": 38,
         "avg_views": 2
       },
@@ -59,11 +59,11 @@
     }
   },
   "channel": {
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "subscribers": 2,
-    "views": 1204,
-    "videos": 146,
-    "watch_hours": 32.3
+    "views": 1212,
+    "videos": 148,
+    "watch_hours": 33.3
   },
   "goals": {
     "fan_funding": {
@@ -327,9 +327,29 @@
       "views": 1204,
       "videos": 146,
       "watch_hours": 32.3
+    },
+    {
+      "date": "2026-12-02",
+      "subscribers": 2,
+      "views": 1212,
+      "videos": 148,
+      "watch_hours": 33.3
     }
   ],
   "videos": [
+    {
+      "date": "2026-12-02",
+      "title": "Study with Wyatt \ud83c\udf05 Before Dawn Lofi | 918 Spyder | Beats to Study & Focus | 3 Hours",
+      "maker": "gemini",
+      "kind": "music",
+      "youtube": "SB_2HwZWBG0",
+      "views": null,
+      "likes": null,
+      "short_views": null,
+      "short2_views": null,
+      "subscribers": 0,
+      "public": false
+    },
     {
       "date": "2026-12-01",
       "title": "Millionaire Mindset Study Ambience \ud83c\udfce\ufe0f 3-Hour Lofi Beats for Grinding & Deep Work | AMG G63",
@@ -338,8 +358,8 @@
       "youtube": "77Ac_WESJpQ",
       "views": 0,
       "likes": 0,
-      "short_views": 0,
-      "short2_views": 0,
+      "short_views": 4,
+      "short2_views": 3,
       "subscribers": 0,
       "public": true
     },
@@ -351,8 +371,8 @@
       "youtube": "A14hIk1aYUc",
       "views": 0,
       "likes": 0,
-      "short_views": 1,
-      "short2_views": 0,
+      "short_views": 2,
+      "short2_views": 1,
       "subscribers": 0,
       "public": true
     },
@@ -390,7 +410,7 @@
       "youtube": "j0NIHlzRv3E",
       "views": 0,
       "likes": 0,
-      "short_views": 1,
+      "short_views": 3,
       "short2_views": 0,
       "subscribers": 0,
       "public": true
@@ -791,7 +811,7 @@
       "maker": "gemini",
       "kind": "music",
       "youtube": "RdUBBfpHW4A",
-      "views": 30,
+      "views": 32,
       "likes": 1,
       "short_views": 13,
       "short2_views": 3,
