@@ -1012,5 +1012,36 @@
     "youtube": "1DScJ19bYKM",
     "short": "ODNDhmlZsX0",
     "short2": "BPLqWHEcA-A"
+  },
+  {
+    "date": "2026-12-02",
+    "photo": "2026-12-02-gt-r-nismo.webp",
+    "recipe": "lofi",
+    "grade": "none",
+    "title": "Deep Work Music \u2013 Earn It | GT-R Nismo Night Studio | 2 Hours",
+    "tag": "ceo-2026-12-02",
+    "car": "Nissan GT-R Nismo",
+    "color": "midnight blue",
+    "scene": "studio_before_dawn",
+    "maker": "gemini",
+    "music_style": "lofi_beats",
+    "music_lead": "electric piano",
+    "music_tempo": "upbeat",
+    "room": "studio",
+    "title_style": "deep_work",
+    "thumb_style": "word",
+    "word": "Earn It",
+    "statement": "Show up. Do the work. Repeat.",
+    "character": null,
+    "songs": [
+      "Rainy Exit",
+      "Quiet Coffee",
+      "Idle Overpass",
+      "Low Glow",
+      "Night Lane",
+      "Wet Gear",
+      "Warm Tunnel",
+      "Quiet Skyline"
+    ]
   }
 ]
