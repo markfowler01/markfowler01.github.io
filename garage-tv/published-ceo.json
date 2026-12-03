@@ -1046,5 +1046,36 @@
     "youtube": "-GcuHmiyXxc",
     "short": "yFE7oZmihx0",
     "short2": "J20uHoqOxAA"
+  },
+  {
+    "date": "2026-12-03",
+    "photo": "2026-12-03-amg-one.webp",
+    "recipe": "lofi",
+    "grade": "none",
+    "title": "Deep Work Music \u2013 Grind Season | AMG One Night Studio | 2 Hours",
+    "tag": "ceo-2026-12-03",
+    "car": "Mercedes-AMG One",
+    "color": "deep burgundy",
+    "scene": "studio_forest_night",
+    "maker": "gemini",
+    "music_style": "deep_focus",
+    "music_lead": "soft guitar",
+    "music_tempo": "upbeat",
+    "room": "studio",
+    "title_style": "deep_work",
+    "thumb_style": "word",
+    "word": "Grind Season",
+    "statement": "Motivation shows up after you start.",
+    "character": null,
+    "songs": [
+      "Midnight Overpass",
+      "Winter Engine",
+      "Neon Shift",
+      "Amber Hour",
+      "Amber Lights",
+      "Slow Signal",
+      "Night Detour",
+      "Warm Hour"
+    ]
   }
 ]
