@@ -1594,5 +1594,36 @@
     "youtube": "SB_2HwZWBG0",
     "short": "4MPhJvW0IwU",
     "short2": "DkXdzg0_eUY"
+  },
+  {
+    "date": "2026-12-03",
+    "photo": "2026-12-03-land-rover-defender.webp",
+    "recipe": "lofi",
+    "grade": "none",
+    "title": "The LoFi Twins' 2 AM Lofi Session \ud83c\udf19 | Land Rover Defender | Beats to Study & Focus | 3 Hours",
+    "tag": "daily-2026-12-03",
+    "car": "Land Rover Defender 110",
+    "color": "giallo yellow",
+    "scene": "studio_2am",
+    "maker": "gemini",
+    "music_style": "chill_trader",
+    "music_lead": "electric piano",
+    "music_tempo": "upbeat",
+    "room": "studio",
+    "title_style": "twins",
+    "thumb_style": "clean",
+    "word": "Torque",
+    "statement": "Excuses don't build anything.",
+    "character": "twins",
+    "songs": [
+      "Midnight Overpass",
+      "Winter Engine",
+      "Neon Shift",
+      "Amber Hour",
+      "Amber Lights",
+      "Slow Signal",
+      "Night Detour",
+      "Warm Hour"
+    ]
   }
 ]
