@@ -1628,5 +1628,36 @@
     "youtube": "bji3NYHEx3A",
     "short": "uQ34hGOE-dY",
     "short2": "q1iON1NDQ34"
+  },
+  {
+    "date": "2026-12-04",
+    "photo": "2026-12-04-koenigsegg-jesko.webp",
+    "recipe": "lofi",
+    "grade": "none",
+    "title": "Forest Night Lofi with Kyleighanne \ud83c\udf32 | Koenigsegg Jesko | 3 Hours",
+    "tag": "daily-2026-12-04",
+    "car": "Koenigsegg Jesko",
+    "color": "deep purple",
+    "scene": "studio_forest_night",
+    "maker": "gemini",
+    "music_style": "chill_trader",
+    "music_lead": "warm synth pluck",
+    "music_tempo": "slow",
+    "room": "studio",
+    "title_style": "twins",
+    "thumb_style": "clean",
+    "word": "Redline",
+    "statement": "Drive the work. Don't let it drive you.",
+    "character": "kyleighanne",
+    "songs": [
+      "Neon Detour",
+      "Open Showroom",
+      "Late Overpass",
+      "Rainy Signal",
+      "Velvet Gear",
+      "Winter Drive",
+      "Soft Detour",
+      "Quiet Asphalt"
+    ]
   }
 ]
