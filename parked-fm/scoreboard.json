@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04 11:19 UTC",
+  "updated": "2026-12-05 00:55 UTC",
   "names": {
     "gemini": "Nano Banana",
     "openai": "ChatGPT",
@@ -8,8 +8,8 @@
   "board": {
     "all": {
       "gemini": {
-        "videos": 47,
-        "counted": 46,
+        "videos": 48,
+        "counted": 48,
         "avg_views": 2
       },
       "openai": {
@@ -25,8 +25,8 @@
     },
     "music": {
       "gemini": {
-        "videos": 41,
-        "counted": 40,
+        "videos": 42,
+        "counted": 42,
         "avg_views": 2
       },
       "openai": {
@@ -59,10 +59,10 @@
     }
   },
   "channel": {
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "subscribers": 2,
-    "views": 1215,
-    "videos": 155,
+    "views": 1220,
+    "videos": 158,
     "watch_hours": 33.3
   },
   "goals": {
@@ -348,21 +348,41 @@
       "views": 1215,
       "videos": 155,
       "watch_hours": 33.3
+    },
+    {
+      "date": "2026-12-05",
+      "subscribers": 2,
+      "views": 1220,
+      "videos": 158,
+      "watch_hours": 33.3
     }
   ],
   "videos": [
+    {
+      "date": "2026-12-05",
+      "title": "Wyatt's Rainy Night Lofi Session \ud83c\udf27\ufe0f | Ferrari F8 | Hip Hop Beats for Deep Focus | 3 Hours",
+      "maker": "gemini",
+      "kind": "music",
+      "youtube": "74KdGL2h_nM",
+      "views": 0,
+      "likes": 0,
+      "short_views": 0,
+      "short2_views": 0,
+      "subscribers": 0,
+      "public": true
+    },
     {
       "date": "2026-12-04",
       "title": "Forest Night Lofi with Kyleighanne \ud83c\udf32 | Koenigsegg Jesko | 3 Hours",
       "maker": "gemini",
       "kind": "music",
       "youtube": "nnpOOSpsOPk",
-      "views": null,
-      "likes": null,
-      "short_views": null,
-      "short2_views": null,
+      "views": 0,
+      "likes": 0,
+      "short_views": 1,
+      "short2_views": 0,
       "subscribers": 0,
-      "public": false
+      "public": true
     },
     {
       "date": "2026-12-03",
@@ -372,7 +392,7 @@
       "youtube": "bji3NYHEx3A",
       "views": 0,
       "likes": 0,
-      "short_views": 0,
+      "short_views": 2,
       "short2_views": 0,
       "subscribers": 0,
       "public": true
