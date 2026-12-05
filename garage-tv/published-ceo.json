@@ -1114,5 +1114,36 @@
     "youtube": "UcesMdy4Jpg",
     "short": "vGeBNqhu5KU",
     "short2": "Pjb56urCAE8"
+  },
+  {
+    "date": "2026-12-05",
+    "photo": "2026-12-05-amg-g63.webp",
+    "recipe": "lofi",
+    "grade": "none",
+    "title": "Deep Work Music \u2013 Stay Ready | AMG G63 Night Studio | 2 Hours",
+    "tag": "ceo-2026-12-05",
+    "car": "Mercedes-AMG G63",
+    "color": "satin black",
+    "scene": "studio_snow_night",
+    "maker": "gemini",
+    "music_style": "lofi_beats",
+    "music_lead": "electric piano",
+    "music_tempo": "upbeat",
+    "room": "studio",
+    "title_style": "deep_work",
+    "thumb_style": "word",
+    "word": "Stay Ready",
+    "statement": "Lock in. The world can wait.",
+    "character": null,
+    "songs": [
+      "Last Garage",
+      "Idle Lights",
+      "Open Hour",
+      "Idle Garage",
+      "Warm Gear",
+      "Slow Shift",
+      "Open Lights",
+      "Warm Glow"
+    ]
   }
 ]
