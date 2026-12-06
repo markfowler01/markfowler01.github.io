@@ -1696,5 +1696,36 @@
     "youtube": "74KdGL2h_nM",
     "short": "mFNxyLff5bw",
     "short2": "WuUdB31kuQI"
+  },
+  {
+    "date": "2026-12-06",
+    "photo": "2026-12-06-taycan-turbo-s.webp",
+    "recipe": "lofi",
+    "grade": "none",
+    "title": "Study with the LoFi Twins \ud83c\udf05 Before Dawn Lofi | Taycan Turbo S | 3 Hours",
+    "tag": "daily-2026-12-06",
+    "car": "Porsche Taycan Turbo S",
+    "color": "metallic red",
+    "scene": "studio_before_dawn",
+    "maker": "gemini",
+    "music_style": "chill_trader",
+    "music_lead": "electric piano",
+    "music_tempo": "upbeat",
+    "room": "studio",
+    "title_style": "twins",
+    "thumb_style": "clean",
+    "word": "Execute",
+    "statement": "The work doesn't care how you feel. Start anyway.",
+    "character": "twins",
+    "songs": [
+      "Night Radio",
+      "Wet Window",
+      "Late Glow",
+      "Quiet Exit",
+      "Night Drive",
+      "Long Window",
+      "Last Detour",
+      "Warm Mile"
+    ]
   }
 ]
