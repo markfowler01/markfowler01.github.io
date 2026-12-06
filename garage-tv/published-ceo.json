@@ -1148,5 +1148,36 @@
     "youtube": "hdxE_oCRWpM",
     "short": "6U5KfiYXocI",
     "short2": "EaofLT-pVw8"
+  },
+  {
+    "date": "2026-12-06",
+    "photo": "2026-12-06-aston-martin-valkyrie.webp",
+    "recipe": "lofi",
+    "grade": "none",
+    "title": "Deep Work Music \u2013 Night Shift | Aston Martin Valkyrie Night Studio | 2 Hours",
+    "tag": "ceo-2026-12-06",
+    "car": "Aston Martin Valkyrie",
+    "color": "gunmetal grey",
+    "scene": "studio_before_dawn",
+    "maker": "gemini",
+    "music_style": "lofi_beats",
+    "music_lead": "electric piano",
+    "music_tempo": "slow",
+    "room": "studio",
+    "title_style": "deep_work",
+    "thumb_style": "word",
+    "word": "Night Shift",
+    "statement": "2AM. Engine off. Mind on.",
+    "character": null,
+    "songs": [
+      "Night Radio",
+      "Wet Window",
+      "Late Glow",
+      "Quiet Exit",
+      "Night Drive",
+      "Long Window",
+      "Last Detour",
+      "Warm Mile"
+    ]
   }
 ]
