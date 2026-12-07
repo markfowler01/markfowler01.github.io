@@ -269,16 +269,18 @@ TWINS_USES = ["Beats to Study & Focus", "Chill Beats to Study, Work & Relax", "H
 
 
 def twins_titles(m, car, h):
+    """The car's full name first (Dec 7): nearly all our views come from YouTube searches for a car
+    ("bmw m1", "ferrari roma", "nsx type s"), so the title leads with what people type."""
     mood, emoji = SCENE_MOODS.get(m.get("scene"), ("Late Night", "🌙"))
     who = TWINS_WHO.get(m.get("character"), "the LoFi Twins")
-    owner = who[0].upper() + who[1:] + ("'" if who.endswith("s") else "'s")
+    full = m.get("car") or car
     seed = sum(map(ord, f"{m.get('scene')}{car}{m.get('character')}"))
-    hook = [f"{mood} Lofi with {who} {emoji}", f"Study with {who} {emoji} {mood} Lofi",
-            f"{owner} {mood} Lofi Session {emoji}"][seed % 3]
-    use = TWINS_USES[seed // 3 % len(TWINS_USES)]
+    use = TWINS_USES[seed % len(TWINS_USES)]
     # kept under 95 characters: YouTube counts some emoji as two
-    return [t for t in (f"{hook} | {car} | {use} | {h} Hours", f"{hook} | {car} | {h} Hours",
-                        f"{hook} | {use} | {h} Hours") if len(t) <= 95] or [f"{hook} | {h} Hours"]
+    return [t for t in (f"{full} {emoji} {mood} Lofi with {who} | {use} | {h} Hours",
+                        f"{full} {emoji} {mood} Lofi with {who} | {h} Hours",
+                        f"{car} {emoji} {mood} Lofi with {who} | {h} Hours") if len(t) <= 95] \
+        or [f"{car} {emoji} {mood} Lofi | {h} Hours"]
 
 
 def sound_name(p):
