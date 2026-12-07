@@ -1730,5 +1730,36 @@
     "youtube": "0NqnMb0gD54",
     "short": "Bbwr9kdQmrU",
     "short2": "549662H2id8"
+  },
+  {
+    "date": "2026-12-07",
+    "photo": "2026-12-07-pagani-huayra.webp",
+    "recipe": "lofi",
+    "grade": "none",
+    "title": "City Night Lofi with Kyleighanne \ud83c\udf03 | Pagani Huayra | Hip Hop Beats for Deep Focus | 3 Hours",
+    "tag": "daily-2026-12-07",
+    "car": "Pagani Huayra",
+    "color": "electric blue",
+    "scene": "studio_city_night",
+    "maker": "gemini",
+    "music_style": "deep_work",
+    "music_lead": "electric piano",
+    "music_tempo": "upbeat",
+    "room": "studio",
+    "title_style": "twins",
+    "thumb_style": "clean",
+    "word": "2AM Drive",
+    "statement": "Slow is smooth. Smooth is fast.",
+    "character": "kyleighanne",
+    "songs": [
+      "Soft Exit",
+      "Winter Skyline",
+      "Second Shift",
+      "Hazy Parking",
+      "Idle Tires",
+      "Second Window",
+      "Slow Window",
+      "Amber Lights"
+    ]
   }
 ]
