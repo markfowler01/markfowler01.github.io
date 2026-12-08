@@ -1764,5 +1764,36 @@
     "youtube": "04ohp0ToWJ4",
     "short": "7jvkN-xH_l8",
     "short2": "4GczdR_FUoE"
+  },
+  {
+    "date": "2026-12-08",
+    "photo": "2026-12-08-bentley-continental-gt.webp",
+    "recipe": "lofi",
+    "grade": "none",
+    "title": "Bentley Continental GT \ud83c\udf32 Forest Night Lofi with Wyatt | 3 Hours",
+    "tag": "daily-2026-12-08",
+    "car": "Bentley Continental GT",
+    "color": "liquid silver",
+    "scene": "studio_forest_night",
+    "maker": "gemini",
+    "music_style": "chill_trader",
+    "music_lead": "felt piano",
+    "music_tempo": "slow",
+    "room": "studio",
+    "title_style": "twins",
+    "thumb_style": "clean",
+    "word": "Green Light",
+    "statement": "Quiet work. Loud results.",
+    "character": "wyatt",
+    "songs": [
+      "Amber Gear",
+      "Wet Skyline",
+      "Last Coffee",
+      "Second Mile",
+      "Winter Asphalt",
+      "Silver Mile",
+      "Soft Tires",
+      "Quiet Parking"
+    ]
   }
 ]
