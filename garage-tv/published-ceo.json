@@ -1216,5 +1216,36 @@
     "youtube": "pI-1wHZH9QI",
     "short": "YqzfiyuUHzU",
     "short2": "Bq5J2p6Q_vY"
+  },
+  {
+    "date": "2026-12-08",
+    "photo": "2026-12-08-koenigsegg-jesko.webp",
+    "recipe": "lofi",
+    "grade": "none",
+    "title": "Deep Work Music \u2013 Redline | Koenigsegg Jesko Night Studio | 2 Hours",
+    "tag": "ceo-2026-12-08",
+    "car": "Koenigsegg Jesko",
+    "color": "british racing green",
+    "scene": "studio_forest_night",
+    "maker": "gemini",
+    "music_style": "lofi_beats",
+    "music_lead": "warm synth pluck",
+    "music_tempo": "slow",
+    "room": "studio",
+    "title_style": "deep_work",
+    "thumb_style": "word",
+    "word": "Redline",
+    "statement": "Drive the work. Don't let it drive you.",
+    "character": null,
+    "songs": [
+      "Amber Gear",
+      "Wet Skyline",
+      "Last Coffee",
+      "Second Mile",
+      "Winter Asphalt",
+      "Silver Mile",
+      "Soft Tires",
+      "Quiet Parking"
+    ]
   }
 ]
