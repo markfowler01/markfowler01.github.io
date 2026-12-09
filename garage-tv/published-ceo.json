@@ -1250,5 +1250,36 @@
     "youtube": "oKqoZt3_vcg",
     "short": "AvqthqfN2s8",
     "short2": "LKeBlhjNXrs"
+  },
+  {
+    "date": "2026-12-09",
+    "photo": "2026-12-09-ferrari-f8.webp",
+    "recipe": "lofi",
+    "grade": "none",
+    "title": "Deep Work Music \u2013 Discipline | Ferrari F8 Night Studio | 2 Hours",
+    "tag": "ceo-2026-12-09",
+    "car": "Ferrari F8 Tributo",
+    "color": "rosso red",
+    "scene": "studio_rain_night",
+    "maker": "gemini",
+    "music_style": "deep_focus",
+    "music_lead": "felt piano",
+    "music_tempo": "upbeat",
+    "room": "studio",
+    "title_style": "deep_work",
+    "thumb_style": "word",
+    "word": "Discipline",
+    "statement": "Warm up the engine. Then go.",
+    "character": null,
+    "songs": [
+      "Long Coffee",
+      "Second Showroom",
+      "Idle Tunnel",
+      "Second Shift",
+      "Winter Asphalt",
+      "Low Lane",
+      "Soft Detour",
+      "Rainy Overpass"
+    ]
   }
 ]
