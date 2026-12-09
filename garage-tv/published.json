@@ -1798,5 +1798,36 @@
     "youtube": "ljF--DweC-o",
     "short": "h9ySSBy3X2U",
     "short2": "9iZwUgpa6l0"
+  },
+  {
+    "date": "2026-12-09",
+    "photo": "2026-12-09-corvette-zr1.webp",
+    "recipe": "lofi",
+    "grade": "none",
+    "title": "Chevrolet Corvette ZR1 \ud83c\udf27\ufe0f Rainy Night Lofi with the LoFi Twins | 3 Hours",
+    "tag": "daily-2026-12-09",
+    "car": "Chevrolet Corvette ZR1",
+    "color": "gloss black",
+    "scene": "studio_rain_night",
+    "maker": "gemini",
+    "music_style": "chill_trader",
+    "music_lead": "warm synth pluck",
+    "music_tempo": "slow",
+    "room": "studio",
+    "title_style": "twins",
+    "thumb_style": "clean",
+    "word": "Hyperfocus",
+    "statement": "Consistency beats intensity.",
+    "character": "twins",
+    "songs": [
+      "Long Coffee",
+      "Second Showroom",
+      "Idle Tunnel",
+      "Second Shift",
+      "Winter Asphalt",
+      "Low Lane",
+      "Soft Detour",
+      "Rainy Overpass"
+    ]
   }
 ]
