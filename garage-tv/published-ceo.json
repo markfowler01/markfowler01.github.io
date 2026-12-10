@@ -1284,5 +1284,36 @@
     "youtube": "GeXUE3xaie8",
     "short": "W5DBEdHLPsQ",
     "short2": "QJK_kIXGPO8"
+  },
+  {
+    "date": "2026-12-10",
+    "photo": "2026-12-10-taycan-turbo-s.webp",
+    "recipe": "lofi",
+    "grade": "none",
+    "title": "Deep Work Music \u2013 Execute | Taycan Turbo S Night Studio | 2 Hours",
+    "tag": "ceo-2026-12-10",
+    "car": "Porsche Taycan Turbo S",
+    "color": "gloss black",
+    "scene": "studio_before_dawn",
+    "maker": "gemini",
+    "music_style": "lofi_beats",
+    "music_lead": "electric piano",
+    "music_tempo": "slow",
+    "room": "studio",
+    "title_style": "deep_work",
+    "thumb_style": "word",
+    "word": "Execute",
+    "statement": "The work doesn't care how you feel. Start anyway.",
+    "character": null,
+    "songs": [
+      "Empty Tires",
+      "Hazy Hour",
+      "Long Engine",
+      "Silver Window",
+      "Late Engine",
+      "Night Lights",
+      "Amber Skyline",
+      "Night Rev"
+    ]
   }
 ]
