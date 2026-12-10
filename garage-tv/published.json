@@ -1832,5 +1832,36 @@
     "youtube": "25W--LYRJrI",
     "short": "7-BjWq-Gh94",
     "short2": "VfjchxwMSFU"
+  },
+  {
+    "date": "2026-12-10",
+    "photo": "2026-12-10-countach-lp400.webp",
+    "recipe": "lofi",
+    "grade": "none",
+    "title": "Lamborghini Countach LP400 \ud83c\udf05 Before Dawn Lofi with Kyleighanne | 3 Hours",
+    "tag": "daily-2026-12-10",
+    "car": "Lamborghini Countach LP400",
+    "color": "sky blue",
+    "scene": "studio_before_dawn",
+    "maker": "gemini",
+    "music_style": "grinder",
+    "music_lead": "felt piano",
+    "music_tempo": "slow",
+    "room": "studio",
+    "title_style": "twins",
+    "thumb_style": "clean",
+    "word": "Laser Focus",
+    "statement": "One more session. Then another.",
+    "character": "kyleighanne",
+    "songs": [
+      "Empty Tires",
+      "Hazy Hour",
+      "Long Engine",
+      "Silver Window",
+      "Late Engine",
+      "Night Lights",
+      "Amber Skyline",
+      "Night Rev"
+    ]
   }
 ]
