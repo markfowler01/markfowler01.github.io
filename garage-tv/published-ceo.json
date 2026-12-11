@@ -1318,5 +1318,36 @@
     "youtube": "JjMJas0p6pg",
     "short": "B7hUdeIIHFo",
     "short2": "EeXudBlGTTI"
+  },
+  {
+    "date": "2026-12-11",
+    "photo": "2026-12-11-pagani-huayra.webp",
+    "recipe": "lofi",
+    "grade": "none",
+    "title": "Deep Work Music \u2013 Calm Mind | Pagani Huayra Night Studio | 2 Hours",
+    "tag": "ceo-2026-12-11",
+    "car": "Pagani Huayra",
+    "color": "pearl white",
+    "scene": "studio_city_night",
+    "maker": "gemini",
+    "music_style": "lofi_beats",
+    "music_lead": "electric piano",
+    "music_tempo": "slow",
+    "room": "studio",
+    "title_style": "deep_work",
+    "thumb_style": "word",
+    "word": "Calm Mind",
+    "statement": "Slow is smooth. Smooth is fast.",
+    "character": null,
+    "songs": [
+      "Long Shift",
+      "Late Detour",
+      "Silver Glow",
+      "Quiet Parking",
+      "Neon Detour",
+      "Wet Signal",
+      "Warm Gear",
+      "Empty Tunnel"
+    ]
   }
 ]
