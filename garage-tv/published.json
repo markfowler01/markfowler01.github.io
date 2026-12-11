@@ -1866,5 +1866,36 @@
     "youtube": "Bwoxr8WE7P8",
     "short": "r1QSP6uTwRE",
     "short2": "4j04wSHnF48"
+  },
+  {
+    "date": "2026-12-11",
+    "photo": "2026-12-11-ford-gt.webp",
+    "recipe": "lofi",
+    "grade": "none",
+    "title": "Ford GT \ud83c\udf03 City Night Lofi with Wyatt | Beats to Study & Focus | 3 Hours",
+    "tag": "daily-2026-12-11",
+    "car": "Ford GT",
+    "color": "deep purple",
+    "scene": "studio_city_night",
+    "maker": "gemini",
+    "music_style": "grinder",
+    "music_lead": "electric piano",
+    "music_tempo": "upbeat",
+    "room": "studio",
+    "title_style": "twins",
+    "thumb_style": "clean",
+    "word": "No Days Off",
+    "statement": "Be someone your goals can count on.",
+    "character": "wyatt",
+    "songs": [
+      "Long Shift",
+      "Late Detour",
+      "Silver Glow",
+      "Quiet Parking",
+      "Neon Detour",
+      "Wet Signal",
+      "Warm Gear",
+      "Empty Tunnel"
+    ]
   }
 ]
