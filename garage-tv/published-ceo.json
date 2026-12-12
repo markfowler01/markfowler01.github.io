@@ -1352,5 +1352,36 @@
     "youtube": "EHrC51isy0c",
     "short": "lgj3_7uLbBc",
     "short2": "P_OnAdTJRAw"
+  },
+  {
+    "date": "2026-12-12",
+    "photo": "2026-12-12-aston-martin-dbs.webp",
+    "recipe": "lofi",
+    "grade": "none",
+    "title": "Deep Work Music \u2013 Green Light | Aston Martin DBS Night Studio | 2 Hours",
+    "tag": "ceo-2026-12-12",
+    "car": "Aston Martin DBS",
+    "color": "papaya orange",
+    "scene": "studio_forest_night",
+    "maker": "gemini",
+    "music_style": "lofi_beats",
+    "music_lead": "electric piano",
+    "music_tempo": "slow",
+    "room": "studio",
+    "title_style": "deep_work",
+    "thumb_style": "word",
+    "word": "Green Light",
+    "statement": "Quiet work. Loud results.",
+    "character": null,
+    "songs": [
+      "Neon Parking",
+      "Night Parking",
+      "Last Window",
+      "Rainy Tunnel",
+      "Rainy Asphalt",
+      "Late Lights",
+      "Soft Parking",
+      "Slow Signal"
+    ]
   }
 ]
