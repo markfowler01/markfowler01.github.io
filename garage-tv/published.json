@@ -1900,5 +1900,36 @@
     "youtube": "Wl4yiIr1y-A",
     "short": "XRFc9BGAxo8",
     "short2": "3QAvkesFODo"
+  },
+  {
+    "date": "2026-12-12",
+    "photo": "2026-12-12-ferrari-roma.webp",
+    "recipe": "lofi",
+    "grade": "none",
+    "title": "Ferrari Roma \ud83c\udf19 2 AM Lofi with the LoFi Twins | Hip Hop Beats for Deep Focus | 3 Hours",
+    "tag": "daily-2026-12-12",
+    "car": "Ferrari Roma",
+    "color": "lime green",
+    "scene": "studio_2am",
+    "maker": "gemini",
+    "music_style": "grinder",
+    "music_lead": "soft guitar",
+    "music_tempo": "upbeat",
+    "room": "studio",
+    "title_style": "twins",
+    "thumb_style": "clean",
+    "word": "Dark Mode",
+    "statement": "Late nights. Clear goals.",
+    "character": "twins",
+    "songs": [
+      "Neon Parking",
+      "Night Parking",
+      "Last Window",
+      "Rainy Tunnel",
+      "Rainy Asphalt",
+      "Late Lights",
+      "Soft Parking",
+      "Slow Signal"
+    ]
   }
 ]
