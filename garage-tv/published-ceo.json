@@ -1386,5 +1386,36 @@
     "youtube": "Om6LU_pKFgE",
     "short": "bPOJA7M90Rc",
     "short2": "OFysq6_ngLQ"
+  },
+  {
+    "date": "2026-12-13",
+    "photo": "2026-12-13-shelby-gt500.webp",
+    "recipe": "lofi",
+    "grade": "none",
+    "title": "Deep Work Music \u2013 Deep Work | Shelby GT500 Night Studio | 2 Hours",
+    "tag": "ceo-2026-12-13",
+    "car": "1967 Shelby GT500",
+    "color": "chalk grey",
+    "scene": "studio_rain_night",
+    "maker": "gemini",
+    "music_style": "lofi_beats",
+    "music_lead": "warm synth pluck",
+    "music_tempo": "slow",
+    "room": "studio",
+    "title_style": "deep_work",
+    "thumb_style": "word",
+    "word": "Deep Work",
+    "statement": "Consistency beats intensity.",
+    "character": null,
+    "songs": [
+      "Velvet Lane",
+      "Amber Lane",
+      "Low Exit",
+      "Long Window",
+      "Quiet Asphalt",
+      "Low Signal",
+      "Silver Garage",
+      "Late Radio"
+    ]
   }
 ]
