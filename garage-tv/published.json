@@ -1968,5 +1968,36 @@
     "youtube": "AK_wQwQKVJ0",
     "short": "fmz7j4wRIOs",
     "short2": "NiJ2uCFjJX4"
+  },
+  {
+    "date": "2026-12-14",
+    "photo": "2026-12-14-bugatti-chiron.webp",
+    "recipe": "lofi",
+    "grade": "none",
+    "title": "Bugatti Chiron \ud83c\udf32 Forest Night Lofi with Wyatt | Cozy Beats for Studying & Coding | 3 Hours",
+    "tag": "daily-2026-12-14",
+    "car": "Bugatti Chiron",
+    "color": "matte grey",
+    "scene": "studio_forest_night",
+    "maker": "gemini",
+    "music_style": "grinder",
+    "music_lead": "warm synth pluck",
+    "music_tempo": "upbeat",
+    "room": "studio",
+    "title_style": "twins",
+    "thumb_style": "clean",
+    "word": "Unstoppable",
+    "statement": "Comfort is the enemy of progress.",
+    "character": "wyatt",
+    "songs": [
+      "Winter Tires",
+      "Slow Overpass",
+      "Quiet Glow",
+      "Neon Gear",
+      "Last Signal",
+      "Empty Mile",
+      "Silver Detour",
+      "Night Parking"
+    ]
   }
 ]
