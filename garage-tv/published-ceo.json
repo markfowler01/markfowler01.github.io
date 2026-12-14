@@ -1420,5 +1420,36 @@
     "youtube": "L0i8DbaiQp8",
     "short": "dBKumNx-LEs",
     "short2": "czxF2ne3VqI"
+  },
+  {
+    "date": "2026-12-14",
+    "photo": "2026-12-14-jaguar-e-type.webp",
+    "recipe": "lofi",
+    "grade": "none",
+    "title": "Deep Work Music \u2013 Laser Focus | Jaguar E-Type Night Studio | 2 Hours",
+    "tag": "ceo-2026-12-14",
+    "car": "Jaguar E-Type",
+    "color": "satin black",
+    "scene": "studio_before_dawn",
+    "maker": "gemini",
+    "music_style": "deep_focus",
+    "music_lead": "felt piano",
+    "music_tempo": "slow",
+    "room": "studio",
+    "title_style": "deep_work",
+    "thumb_style": "word",
+    "word": "Laser Focus",
+    "statement": "One more session. Then another.",
+    "character": null,
+    "songs": [
+      "Winter Tires",
+      "Slow Overpass",
+      "Quiet Glow",
+      "Neon Gear",
+      "Last Signal",
+      "Empty Mile",
+      "Silver Detour",
+      "Night Parking"
+    ]
   }
 ]
