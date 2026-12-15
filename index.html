@@ -2949,51 +2949,7 @@ function aoSubmitContact(e) {
 })();
 </script>
 
-<!-- HVCO POPUP -->
-<div id="ao-hvco-overlay">
-  <div id="ao-hvco-modal">
-    <button id="ao-hvco-close" onclick="document.getElementById('ao-hvco-overlay').classList.remove('open')">✕</button>
-    <div id="ao-hvco-form-wrap">
-      <div class="ao-hvco-badge">Free Download -No Spam, Ever</div>
-      <h3>The Collision Shop<br>ADAS Liability Checklist</h3>
-      <p>Every job. Every time. 12 things your shop must document to stay protected when a lawyer comes calling. Used by Western Washington's top collision shops.</p>
-      <form id="ao-hvco-form" onsubmit="aoHvcoSubmit(event)">
-        <input type="text" name="name" placeholder="Your name" required />
-        <input type="email" name="email" placeholder="Work email address" required />
-        <button type="submit">Send Me the Free Checklist →</button>
-      </form>
-      <p class="ao-hvco-note">We'll send it straight to your inbox. No pitch, no follow-up spam -just the checklist.</p>
-    </div>
-    <div id="ao-hvco-thanks">
-      <div style="font-size:3rem;margin-bottom:16px;">✅</div>
-      <h4>Check your inbox!</h4>
-      <p>The ADAS Liability Checklist is on its way. If you don't see it in 5 minutes, check your spam folder.</p>
-    </div>
-  </div>
-</div>
-
-<script>
-function aoHvcoSubmit(e) {
-  e.preventDefault();
-  var form = document.getElementById('ao-hvco-form');
-  var name = form.querySelector('[name="name"]').value;
-  var email = form.querySelector('[name="email"]').value;
-  // Send lead to email
-  window.open('mailto:info@absoluteadas.com?subject=ADAS Checklist Request&body=Name: ' + encodeURIComponent(name) + '%0AEmail: ' + encodeURIComponent(email), '_blank');
-  document.getElementById('ao-hvco-form-wrap').style.display = 'none';
-  document.getElementById('ao-hvco-thanks').style.display = 'block';
-  setTimeout(function() { document.getElementById('ao-hvco-overlay').classList.remove('open'); }, 4000);
-}
-// Exit-intent: show popup when mouse heads toward top of browser (back button area)
-if (!sessionStorage.getItem('ao-hvco-seen')) {
-  document.addEventListener('mouseleave', function(e) {
-    if (e.clientY <= 10) {
-      document.getElementById('ao-hvco-overlay').classList.add('open');
-      sessionStorage.setItem('ao-hvco-seen', '1');
-    }
-  });
-}
-</script>
+<!-- Sign-up pop-up removed 2026-12-15 (Mark) -->
 
 <script>
 (function() {
