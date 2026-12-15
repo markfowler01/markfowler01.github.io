@@ -71,6 +71,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
+          # the log as it is now, not as it was when this run was queued: a run that waited behind
+          # another must see the video that one just posted (Dec 15 nearly posted twice)
+          ref: main
           sparse-checkout: garage-tv/published.json
           sparse-checkout-cone-mode: false
       - id: today
