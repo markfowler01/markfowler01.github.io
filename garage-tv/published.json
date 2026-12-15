@@ -2002,5 +2002,36 @@
     "youtube": "JWAbZTthBYk",
     "short": "A6BYKKNGY4k",
     "short2": "na9-1I2QH40"
+  },
+  {
+    "date": "2026-12-15",
+    "photo": "2026-12-15-911-carrera-rs-2-7.webp",
+    "recipe": "lofi",
+    "grade": "none",
+    "title": "Porsche 911 Carrera RS 2.7 \ud83c\udf05 Before Dawn Lofi with the LoFi Twins | 3 Hours",
+    "tag": "daily-2026-12-15",
+    "car": "Porsche 911 Carrera RS 2.7",
+    "color": "gloss black",
+    "scene": "studio_before_dawn",
+    "maker": "gemini",
+    "music_style": "chill_trader",
+    "music_lead": "soft guitar",
+    "music_tempo": "slow",
+    "room": "studio",
+    "title_style": "twins",
+    "thumb_style": "clean",
+    "word": "Track Mode",
+    "statement": "Close everything but this.",
+    "character": "twins",
+    "songs": [
+      "Hazy Gear",
+      "Neon Glow",
+      "Rainy Gear",
+      "Hazy Coffee",
+      "Last Skyline",
+      "Rainy Asphalt",
+      "Rainy Coffee",
+      "Night Mile"
+    ]
   }
 ]
