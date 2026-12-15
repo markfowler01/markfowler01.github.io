@@ -1454,5 +1454,36 @@
     "youtube": "4vvyAd3Y94w",
     "short": "HTJyVbe2ybA",
     "short2": "5rJwADCCIIg"
+  },
+  {
+    "date": "2026-12-15",
+    "photo": "2026-12-15-corvette-zr1.webp",
+    "recipe": "lofi",
+    "grade": "none",
+    "title": "Deep Work Music \u2013 No Days Off | Corvette ZR1 Night Studio | 2 Hours",
+    "tag": "ceo-2026-12-15",
+    "car": "Chevrolet Corvette ZR1",
+    "color": "british racing green",
+    "scene": "studio_city_night",
+    "maker": "gemini",
+    "music_style": "deep_focus",
+    "music_lead": "electric piano",
+    "music_tempo": "slow",
+    "room": "studio",
+    "title_style": "deep_work",
+    "thumb_style": "word",
+    "word": "No Days Off",
+    "statement": "Be someone your goals can count on.",
+    "character": null,
+    "songs": [
+      "Hazy Gear",
+      "Neon Glow",
+      "Rainy Gear",
+      "Hazy Coffee",
+      "Last Skyline",
+      "Rainy Asphalt",
+      "Rainy Coffee",
+      "Night Mile"
+    ]
   }
 ]
