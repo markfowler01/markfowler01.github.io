@@ -1488,5 +1488,36 @@
     "youtube": "eU3UsyIz54c",
     "short": "uzplyP088u0",
     "short2": "MqUgTqKHHmI"
+  },
+  {
+    "date": "2026-12-16",
+    "photo": "2026-12-16-ferrari-roma.webp",
+    "recipe": "lofi",
+    "grade": "none",
+    "title": "Deep Work Music \u2013 Dark Mode | Ferrari Roma Night Studio | 2 Hours",
+    "tag": "ceo-2026-12-16",
+    "car": "Ferrari Roma",
+    "color": "gloss black",
+    "scene": "studio_2am",
+    "maker": "gemini",
+    "music_style": "deep_focus",
+    "music_lead": "warm synth pluck",
+    "music_tempo": "upbeat",
+    "room": "studio",
+    "title_style": "deep_work",
+    "thumb_style": "word",
+    "word": "Dark Mode",
+    "statement": "Keep your foot on the gas.",
+    "character": null,
+    "songs": [
+      "Quiet Gear",
+      "Empty Shift",
+      "Neon Mile",
+      "Wet Signal",
+      "Winter Drive",
+      "Late Showroom",
+      "Silver Lane",
+      "Idle Signal"
+    ]
   }
 ]
