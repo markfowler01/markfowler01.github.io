@@ -1522,5 +1522,35 @@
     "youtube": "kihzSpbv1Tk",
     "short": "8Q-eAyeJ3Y0",
     "short2": "U-DrSM3YYtM"
+  },
+  {
+    "date": "2026-12-17",
+    "photo": "2026-12-17-bmw-m1.webp",
+    "recipe": "lofi",
+    "grade": "none",
+    "title": "Deep Work Music \u2013 Full Throttle | BMW M1 Night Studio | 2 Hours",
+    "tag": "ceo-2026-12-17",
+    "car": "BMW M1",
+    "color": "midnight blue",
+    "scene": "studio_rain_night",
+    "maker": "gemini",
+    "music_style": "deep_focus",
+    "music_lead": "soft guitar",
+    "music_tempo": "slow",
+    "room": "studio",
+    "title_style": "deep_work",
+    "thumb_style": "word",
+    "word": "Full Throttle",
+    "statement": "Excuses don't build anything.",
+    "character": null,
+    "songs": [
+      "Second Window",
+      "Idle Shift",
+      "Amber Tires",
+      "Second Rev",
+      "Second Shift",
+      "Quiet Tires",
+      "Silver Lane"
+    ]
   }
 ]
