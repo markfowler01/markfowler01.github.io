@@ -2070,5 +2070,36 @@
     "youtube": "x7GE_kpScuE",
     "short": "cUBkXNg6GX8",
     "short2": "R7jffImFJUs"
+  },
+  {
+    "date": "2026-12-17",
+    "photo": "2026-12-17-911-gt3-rs.webp",
+    "recipe": "lofi",
+    "grade": "none",
+    "title": "Porsche 911 GT3 RS \ud83c\udf27\ufe0f Rainy Night Lofi with Wyatt | 3 Hours",
+    "tag": "daily-2026-12-17",
+    "car": "Porsche 911 GT3 RS",
+    "color": "sky blue",
+    "scene": "studio_rain_night",
+    "maker": "gemini",
+    "music_style": "deep_work",
+    "music_lead": "felt piano",
+    "music_tempo": "upbeat",
+    "room": "studio",
+    "title_style": "twins",
+    "thumb_style": "clean",
+    "word": "Earn It",
+    "statement": "Stay hungry.",
+    "character": "wyatt",
+    "songs": [
+      "Second Overpass",
+      "Amber Tires",
+      "Second Shift",
+      "Rainy Window",
+      "Quiet Tires",
+      "Second Showroom",
+      "Velvet Hour",
+      "Silver Gear"
+    ]
   }
 ]
