@@ -110,6 +110,15 @@ def main():
 
     secrets = [("YT_CLIENT_ID", client_id), ("YT_CLIENT_SECRET", client_secret),
                ("YT_REFRESH_TOKEN", tok["refresh_token"])]
+    if adas and copy(tok["refresh_token"]):
+        # no Terminal steps: the key goes on the clipboard, GitHub opens, Mark pastes once
+        webbrowser.open(NEW_SECRET)
+        subprocess.Popen(["/bin/sh", "-c", "sleep 900; printf '' | pbcopy"], start_new_session=True)
+        print("\nSigned in. The key is copied. On the GitHub page that just opened:\n"
+              "  Name:   YT_REFRESH_TOKEN_ADAS\n"
+              "  Secret: click the box and press Cmd+V\n"
+              "then click Add secret. (The clipboard clears itself in 15 minutes.)")
+        return
     if ceo or adas:
         name = "YT_REFRESH_TOKEN_ADAS" if adas else "YT_REFRESH_TOKEN_CEO"
         if not copy(name):
