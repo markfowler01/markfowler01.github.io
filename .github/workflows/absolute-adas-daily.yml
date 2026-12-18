@@ -12,7 +12,7 @@ on:
   workflow_dispatch:          # "Run workflow" button
     inputs:
       question:
-        description: "Question id from adas-tv/questions.json (empty = the next unposted one)"
+        description: "Question id from adas-tv/questions.json or onboarding.json (empty = the next unposted question)"
         type: string
         default: ""
       preview:
@@ -54,7 +54,7 @@ jobs:
           elif { [ "${{ github.event_name }}" = schedule ] || [ "${{ inputs.only_if_missing }}" = true ]; } && TZ=America/Los_Angeles python3 -c "
           import datetime, json, sys
           log = json.load(open('adas-tv/published.json'))
-          sys.exit(0 if any(e.get('date') == datetime.date.today().isoformat() and e.get('youtube') for e in log) else 1)"; then
+          sys.exit(0 if any(e.get('date') == datetime.date.today().isoformat() and e.get('youtube') and e.get('kind') != 'onboarding' for e in log) else 1)"; then
             skip=true
             echo "::notice::Today's video is already up; this run stands down."
           fi

@@ -59,9 +59,14 @@ def load(path, default):
         return default
 
 
+def onboarding():
+    """Onboarding how-tos (onboarding.json): posted when asked for by id, never by the daily run."""
+    return load(os.path.join(HERE, "onboarding.json"), [])
+
+
 def next_question(qs, log, want=None):
     if want:
-        q = next((x for x in qs if x["id"] == want), None)
+        q = next((x for x in qs + onboarding() if x["id"] == want), None)
         if not q:
             sys.exit(f"no question with id {want!r}")
         return q
@@ -92,7 +97,7 @@ def details(q):
 def voice_scenes(q, closer_i):
     """Voice every scene; returns the scenes with timings and the whole soundtrack."""
     scenes = [dict(sc) for sc in q["scenes"]]
-    closer = CLOSERS[closer_i % len(CLOSERS)]
+    closer = q.get("closer") or CLOSERS[closer_i % len(CLOSERS)]
     scenes.append(dict(eyebrow="Your next move", head=closer["head"], say=closer["say"], cta=True))
     audio = b""
     for i, sc in enumerate(scenes):
@@ -142,7 +147,7 @@ def build(outdir, want=None, sample=False):
         json.dump(d, f, indent=1)
     from zoneinfo import ZoneInfo
     today = dt.datetime.now(ZoneInfo("America/Los_Angeles")).date().isoformat()
-    tag = f"adas-{today}"
+    tag = f"adas-{today}-{q['id']}"
     open(os.path.join(outdir, "TAG"), "w").write(tag)
     open(os.path.join(outdir, "QID"), "w").write(q["id"])
     open(os.path.join(outdir, "RELEASE_TITLE"), "w").write(f"Absolute ADAS: {q['title']}")
@@ -155,8 +160,12 @@ def build(outdir, want=None, sample=False):
 def record(tag, qid, video, short):
     log = load(LOG, [])
     qs = {q["id"]: q for q in load(os.path.join(HERE, "questions.json"), [])}
-    log.append(dict(date=tag.replace("adas-", ""), tag=tag, id=qid, title=qs.get(qid, {}).get("title", ""),
-                    youtube=video or "", short=short or ""))
+    ob = {q["id"]: q for q in onboarding()}
+    entry = dict(date=tag[5:15], tag=tag, id=qid, title=(qs.get(qid) or ob.get(qid) or {}).get("title", ""),
+                 youtube=video or "", short=short or "")
+    if qid in ob:
+        entry["kind"] = "onboarding"    # doesn't count as the day's question video
+    log.append(entry)
     with open(LOG, "w") as f:
         json.dump(log, f, indent=1)
         f.write("\n")

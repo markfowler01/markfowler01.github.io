@@ -95,6 +95,10 @@ def problems(q):
 
 def main():
     qs = json.load(open(os.path.join(HERE, "questions.json")))
+    try:
+        qs += json.load(open(os.path.join(HERE, "onboarding.json")))
+    except FileNotFoundError:
+        pass
     seen, bad = set(), 0
     for q in qs:
         if q.get("id") in seen:

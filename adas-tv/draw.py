@@ -30,8 +30,8 @@ class Pic:
     def path(self, pts, **kw):
         return self.line(*pts, **kw)
 
-    def text(self, x, y, s, size=40, color=INK):
-        self.texts.append(dict(x=x, y=y, text=s, size=size, color=color))
+    def text(self, x, y, s, size=40, color=INK, font="hand"):
+        self.texts.append(dict(x=x, y=y, text=s, size=size, color=color, font=font))
         return self
 
 
@@ -215,7 +215,7 @@ def laptop(screen=""):
     p.line((30, 116), (8, 132))
     p.line((190, 116), (212, 132))
     if screen:
-        p.text(110, 62, screen, 56)
+        p.text(110, 62, screen, 56 if len(screen) <= 5 else max(26, 300 / len(screen)))
     return p
 
 
@@ -452,6 +452,36 @@ def logo():
     return p
 
 
+def menu(rows=("Configure",), pick=0, title=None):
+    """A software screen drawn by hand: a window with typed menu rows and the one to click
+    circled in orange. Text is typeset (the pen never draws letters)."""
+    rows = list(rows)
+    longest = max([len(r) for r in rows] + [len(title or "")])
+    w = max(300, 21 * longest + 90)
+    top = 64 if title else 22
+    h = top + 66 * len(rows) + 14
+    p = Pic(w, h)
+    p.path(rrect(6, 6, w - 12, h - 12, 10))
+    if title:
+        p.line((6, 52), (w - 6, 52))
+        p.text(w / 2, 30, title, 30, INK, font="700")
+    for i, r in enumerate(rows):
+        cy = top + 66 * i + 33
+        p.text(w / 2, cy, r, 34, INK, font="500")
+        if i == pick:
+            p.path(rrect(22, cy - 27, w - 44, 54, 24), color=ACCENT, width=1.3)
+    return p
+
+
+def toggle():
+    """The on/off switch, slid to ON."""
+    p = Pic(200, 100)
+    p.path(rrect(10, 20, 180, 64, 32), fill=ACCENT)
+    p.path(circle(154, 52, 24), fill=WHITE)
+    p.text(64, 52, "ON", 34, WHITE, font="800")
+    return p
+
+
 def quote(text="Not me."):
     p = Pic(max(120, 22 * len(text)), 60)
     p.text(p.w / 2, 30, f"\u201c{text}\u201d", 44)
@@ -467,7 +497,7 @@ def word(text="or"):
 ICONS = {f.__name__: f for f in (
     person, car, van, windshield, camera, radar, target, clock, doc, laptop, scantool, check, xmark,
     question, stop, tape, wrench, dollar, bill, shield, phone, tire, gauge, alignment, road, calendar,
-    bsm, magnifier, warning, dash, photo, shop, bumper, arrow, logo, quote, word)}
+    bsm, magnifier, warning, dash, photo, shop, bumper, arrow, logo, quote, word, menu, toggle)}
 
 
 def make(item):
@@ -530,7 +560,7 @@ def layout(items, W, H, max_scale=1.7, gap=44, seed=1, label_size=40):
                                         fill=st["fill"], owner=owner))
             for t in p.texts:
                 out_texts.append(dict(x=x + t["x"] * s, y=top + t["y"] * s, text=t["text"],
-                                      size=t["size"] * s, color=t["color"], owner=owner))
+                                      size=t["size"] * s, color=t["color"], owner=owner, font=t.get("font", "hand")))
             if label:
                 out_texts.append(dict(x=x + p.w * s / 2, y=base + label_size * 0.85, text=label,
                                       size=label_size, color=INK, owner=owner))
