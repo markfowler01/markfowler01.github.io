@@ -1555,5 +1555,36 @@
     "youtube": "cyXB158XIgw",
     "short": "9FyfMOhWy80",
     "short2": "kTheXVh3o_c"
+  },
+  {
+    "date": "2026-12-18",
+    "photo": "2026-12-18-bugatti-chiron.webp",
+    "recipe": "lofi",
+    "grade": "none",
+    "title": "Deep Work Music \u2013 Unstoppable | Bugatti Chiron Night Studio | 2 Hours",
+    "tag": "ceo-2026-12-18",
+    "car": "Bugatti Chiron",
+    "color": "liquid silver",
+    "scene": "studio_forest_night",
+    "maker": "gemini",
+    "music_style": "deep_focus",
+    "music_lead": "warm synth pluck",
+    "music_tempo": "slow",
+    "room": "studio",
+    "title_style": "deep_work",
+    "thumb_style": "word",
+    "word": "Unstoppable",
+    "statement": "The work doesn't care how you feel. Start anyway.",
+    "character": null,
+    "songs": [
+      "Winter Tunnel",
+      "Idle Engine",
+      "Neon Engine",
+      "Velvet Glow",
+      "Rainy Garage",
+      "Last Overpass",
+      "Idle Coffee",
+      "Midnight Gear"
+    ]
   }
 ]
