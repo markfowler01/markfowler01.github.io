@@ -24,6 +24,9 @@ Skip a question already in `questions.json` (check the ids and titles).
   except one line in the last scene at most.
 
 ## Facts we stand on (do not go past them)
+- Never make one reason sound like the only reason a calibration is required. A windshield
+  replacement is one of several; the procedure for that exact vehicle lists them all (Mark, Dec 18).
+  Name other reasons only once Mark confirms them here.
 - Follow the manufacturer's procedure for the exact vehicle (by VIN). Say "many manufacturers"
   or "most manufacturers", never "every car", unless it truly is every car.
 - Ford and GM (Chevy, GMC, Cadillac, Buick) windshield cameras are dynamic only: never targets

@@ -97,7 +97,7 @@ def voice_scenes(q, closer_i):
     audio = b""
     for i, sc in enumerate(scenes):
         pcm = tts.say(sc["say"])
-        lead, tail = 0.25, (1.6 if i == len(scenes) - 1 else 0.6)
+        lead, tail = 0.15, (1.4 if i == len(scenes) - 1 else 0.4)
         sc.update(lead=lead, speech=tts.seconds(pcm), dur=lead + tts.seconds(pcm) + tail)
         audio += tts.silence(lead) + pcm + tts.silence(tail)
         print(f"  scene {i + 1}: {sc['dur']:.1f}s  {sc['say'][:60]}", flush=True)

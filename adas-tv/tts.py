@@ -19,8 +19,12 @@ RATE = 24000
 ADAS_SAY = os.environ.get("ADAS_SAY") or "AY-dass"
 VOICE = os.environ.get("ADAS_TV_VOICE") or "ash"                  # OpenAI voice
 GEMINI_VOICE = os.environ.get("ADAS_TV_GEMINI_VOICE") or "Charon"
-STYLE = ("Calm, confident and plain-spoken, like an experienced mobile calibration technician talking to a "
-         "collision shop owner in his bay. Warm, steady, medium pace, no hype. Short pauses at the periods.")
+STYLE = ("Confident and plain-spoken, like an experienced mobile calibration technician talking to a "
+         "collision shop owner in his bay. Warm and steady, a brisk natural pace that keeps moving, no hype, "
+         "only brief pauses at the periods.")
+# Mark (Dec 18): "the speaking is a little too slow". Every line is sped up this much after the voice
+# makes it, pitch unchanged. ADAS_TV_TEMPO=1.0 turns it off.
+TEMPO = float(os.environ.get("ADAS_TV_TEMPO") or 1.12)
 
 DIGITS = "zero one two three four five six seven eight nine".split()
 
@@ -55,11 +59,11 @@ def say(text, provider=None, adas=None):
         p = p.strip()
         try:
             if p == "openai" and os.environ.get("OPENAI_API_KEY"):
-                return openai_pcm(line)
+                return faster(openai_pcm(line))
             if p == "gemini" and os.environ.get("GEMINI_API_KEY"):
-                return gemini_pcm(line)
+                return faster(gemini_pcm(line))
             if p == "say" and subprocess.run(["which", "say"], capture_output=True).returncode == 0:
-                return say_pcm(line)
+                return faster(say_pcm(line))
         except Exception as e:  # try the next voice
             errors.append(f"{p}: {e}")
             print(f"::warning::{p} voice failed: {e}")
@@ -110,6 +114,17 @@ def say_pcm(line):
         out = subprocess.run([ffmpeg(), "-v", "error", "-i", aiff, "-f", "s16le", "-ac", "1", "-ar", str(RATE), "-"],
                              check=True, capture_output=True)
         return out.stdout
+
+
+def faster(pcm):
+    """Speed the line up by TEMPO without changing the pitch (ffmpeg atempo)."""
+    if abs(TEMPO - 1.0) < 0.01:
+        return pcm
+    from render import ffmpeg
+    out = subprocess.run([ffmpeg(), "-v", "error", "-f", "s16le", "-ar", str(RATE), "-ac", "1", "-i", "-",
+                          "-filter:a", f"atempo={TEMPO}", "-f", "s16le", "-ar", str(RATE), "-ac", "1", "-"],
+                         input=pcm, capture_output=True, check=True)
+    return out.stdout
 
 
 def seconds(pcm):
