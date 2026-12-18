@@ -1,0 +1,138 @@
+name: Absolute ADAS question video
+
+# The Absolute ADAS YouTube channel (Mark, Dec 18): one animated question video each weekday, the
+# questions estimators and shop owners type into YouTube, in the look of the Dec 15 explainers.
+# adas-tv/ makes it from the next unposted script in adas-tv/questions.json: voiced, hand-drawn,
+# a wide video, a tall Short and a thumbnail. Its own log (adas-tv/published.json) and YouTube
+# sign-in (YT_REFRESH_TOKEN_ADAS; until Mark adds it, a scheduled run stands down and posts nothing).
+# Started on time by a Claude scheduled task; GitHub's own schedule is only a backup.
+on:
+  schedule:
+    - cron: '41 13 * * 1-5'   # backup, 5:41 am Pacific in winter, weekdays
+  workflow_dispatch:          # "Run workflow" button
+    inputs:
+      question:
+        description: "Question id from adas-tv/questions.json (empty = the next unposted one)"
+        type: string
+        default: ""
+      preview:
+        description: "Preview only: build the video, the Short and the ADAS pronunciation sample, attach them to a 'preview' release; post and record nothing"
+        type: boolean
+        default: false
+      only_if_missing:
+        description: "Skip if today's video is already up (the on-time starter sets this)"
+        type: boolean
+        default: false
+      post_now:
+        description: "Make the video and the Short public as soon as they upload, not at 7 am / noon Pacific"
+        type: boolean
+        default: false
+
+concurrency: absolute-adas-daily
+
+jobs:
+  # Several starters can fire on one day (the on-time starter, GitHub's late schedule); the first
+  # posts and the rest stand down. Without the YouTube sign-in a non-preview run stands down too.
+  check:
+    runs-on: ubuntu-latest
+    outputs:
+      skip: ${{ steps.today.outputs.skip }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout: adas-tv/published.json
+          sparse-checkout-cone-mode: false
+      - id: today
+        env:
+          HAS_YT: ${{ secrets.YT_REFRESH_TOKEN_ADAS != '' }}
+        run: |
+          skip=false
+          if [ "${{ inputs.preview }}" != true ] && [ "$HAS_YT" != true ]; then
+            skip=true
+            echo "::notice::No YT_REFRESH_TOKEN_ADAS yet (run garage-tv/get_youtube_token.py --adas); nothing to post to."
+          elif { [ "${{ github.event_name }}" = schedule ] || [ "${{ inputs.only_if_missing }}" = true ]; } && TZ=America/Los_Angeles python3 -c "
+          import datetime, json, sys
+          log = json.load(open('adas-tv/published.json'))
+          sys.exit(0 if any(e.get('date') == datetime.date.today().isoformat() and e.get('youtube') for e in log) else 1)"; then
+            skip=true
+            echo "::notice::Today's video is already up; this run stands down."
+          fi
+          echo "skip=$skip" >> "$GITHUB_OUTPUT"
+
+  build:
+    needs: check
+    if: needs.check.outputs.skip != 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install tools
+        run: pip install Pillow imageio-ffmpeg
+
+      - name: Check the scripts
+        run: python adas-tv/check.py
+
+      - name: Make the video
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}   # the narration voice
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}   # the backup voice
+          ADAS_SAY: ${{ vars.ADAS_SAY }}                  # how the voice says ADAS (default AY-dass)
+          ADAS_TV_VOICE: ${{ vars.ADAS_TV_VOICE }}
+          QUESTION: ${{ inputs.question }}
+        run: |
+          args="--outdir kit"
+          [ -n "$QUESTION" ] && args="$args --id $QUESTION"
+          [ "${{ inputs.preview }}" = true ] && args="$args --sample"
+          python adas-tv/build.py $args
+          q=$(cat kit/QID)
+          cp kit/video.mp4 "kit/$q-wide.mp4"
+          cp kit/short.mp4 "kit/$q-short.mp4"
+
+      - name: Publish the kit as a release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          q=$(cat kit/QID)
+          files=("kit/$q-wide.mp4" "kit/$q-short.mp4" kit/thumbnail.jpg kit/details.txt)
+          [ -f kit/adas-pronunciation.m4a ] && files+=(kit/adas-pronunciation.m4a)
+          if [ "${{ inputs.preview }}" = true ]; then
+            tag="adas-preview-$(date -u +%Y%m%d-%H%M%S)"
+            gh release create "$tag" "${files[@]}" --prerelease --title "Preview: $(cat kit/RELEASE_TITLE)" --notes-file kit/details.txt
+          else
+            tag=$(cat kit/TAG)
+            gh release delete "$tag" --yes --cleanup-tag 2>/dev/null || true
+            gh release create "$tag" "${files[@]}" --title "$(cat kit/RELEASE_TITLE)" --notes-file kit/details.txt
+          fi
+          echo "https://github.com/${{ github.repository }}/releases/tag/$tag"
+
+      - name: Upload to YouTube
+        if: ${{ !inputs.preview }}
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN_ADAS }}
+          YT_PRIVACY: ${{ vars.YT_PRIVACY_ADAS || 'public' }}
+        run: |
+          # the video goes public at 10:00 Eastern (7 am Pacific), the Short at 15:00 Eastern (noon Pacific)
+          at=(--at 10:00); at2=(--at 15:00)
+          [ "${{ inputs.post_now }}" = true ] && at=() && at2=()
+          python garage-tv/youtube_upload.py kit/video.mp4 kit/thumbnail.jpg kit/details.json "${at[@]}" --id-file kit/video_id.txt
+          python garage-tv/youtube_upload.py kit/short.mp4 - kit/details.json --short "${at2[@]}" --full-id="$(cat kit/video_id.txt)" --id-file kit/short_id.txt \
+            || echo "::warning::the Short didn't upload; the video did"
+          python adas-tv/build.py --log "$(cat kit/TAG)" "$(cat kit/QID)" "$(cat kit/video_id.txt)" "$(cat kit/short_id.txt 2>/dev/null)"
+
+      - name: Save the YouTube links in the log
+        if: ${{ !inputs.preview && hashFiles('kit/video_id.txt') != '' }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add adas-tv/published.json
+          git diff --staged --quiet || (git commit -m "Absolute ADAS: posted $(cat kit/QID)" && git pull --rebase && git push)

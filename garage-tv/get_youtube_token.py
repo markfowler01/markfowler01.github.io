@@ -14,6 +14,8 @@ one at a time, so you only paste (Cmd+V).
                                          invalid_grant, or after publishing the consent screen)
   python3 get_youtube_token.py --ceo     signs in the CEO Focus channel: pick CEO Focus in the
                                          browser; it adds one secret, YT_REFRESH_TOKEN_CEO
+  python3 get_youtube_token.py --adas    signs in the Absolute ADAS channel: pick Absolute_ADAS in the
+                                         browser; it adds one secret, YT_REFRESH_TOKEN_ADAS
 """
 import glob
 import http.server
@@ -62,6 +64,9 @@ def main():
     ceo = "--ceo" in sys.argv  # the CEO Focus channel: same Google client, its own sign-in
     if ceo:
         sys.argv.remove("--ceo")
+    adas = "--adas" in sys.argv  # the Absolute ADAS question videos (adas-tv): same client, its own sign-in
+    if adas:
+        sys.argv.remove("--adas")
     if len(sys.argv) == 3:
         client_id, client_secret = sys.argv[1], sys.argv[2]
     elif len(sys.argv) == 1:
@@ -105,8 +110,8 @@ def main():
 
     secrets = [("YT_CLIENT_ID", client_id), ("YT_CLIENT_SECRET", client_secret),
                ("YT_REFRESH_TOKEN", tok["refresh_token"])]
-    if ceo:
-        name = "YT_REFRESH_TOKEN_CEO"
+    if ceo or adas:
+        name = "YT_REFRESH_TOKEN_ADAS" if adas else "YT_REFRESH_TOKEN_CEO"
         if not copy(name):
             print(f"Add this in GitHub > Settings > Secrets and variables > Actions > New repository secret:\n\n"
                   f"{name} = {tok['refresh_token']}")
@@ -116,7 +121,7 @@ def main():
         copy(tok["refresh_token"])
         input("Value copied. Click the Secret box, press Cmd+V, click Add secret, then press Enter here...")
         copy("")
-        print("\nDone. CEO Focus uploads itself from now on.")
+        print("\nDone. " + ("The Absolute ADAS channel" if adas else "CEO Focus") + " uploads itself from now on.")
         return
     if renew and copy(tok["refresh_token"]):
         webbrowser.open(EDIT_TOKEN)

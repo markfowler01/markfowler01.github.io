@@ -70,7 +70,8 @@ def upload(video, thumb, details, short=False, full_id=None, at=None):
         h = details.get("hours", 8)
         desc = details.get("short_description", f"The full {h}-hour video is on the channel.")
         if full_id:
-            desc = f"Full {h}-hour video: https://youtu.be/{full_id}\n\n" + desc
+            label = details.get("full_label") or f"Full {h}-hour video"
+            desc = f"{label}: https://youtu.be/{full_id}\n\n" + desc
     meta = {
         "snippet": {
             "title": title,
