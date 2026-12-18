@@ -135,4 +135,13 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add adas-tv/published.json
-          git diff --staged --quiet || (git commit -m "Absolute ADAS: posted $(cat kit/QID)" && git pull --rebase && git push)
+          git diff --staged --quiet && exit 0
+          git commit -m "Absolute ADAS: posted $(cat kit/QID)"
+          # the video is already up; a network blip here (Dec 18) must not lose the log, or the
+          # next run posts the same question again: keep trying for about 5 minutes
+          for i in 1 2 3 4 5 6 7 8; do
+            git pull --rebase && git push && exit 0
+            echo "::warning::saving the log failed (try $i), retrying"; sleep $((i * 10))
+          done
+          echo "::error::the video posted but the log didn't save; add $(cat kit/QID) to adas-tv/published.json by hand"
+          exit 1
