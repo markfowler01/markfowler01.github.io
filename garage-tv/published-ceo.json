@@ -1589,5 +1589,36 @@
     "youtube": "gdGBRwLfrnY",
     "short": "h8xbeY8BRN4",
     "short2": "sanaMxX9KYw"
+  },
+  {
+    "date": "2026-12-19",
+    "photo": "2026-12-19-carrera-gt.webp",
+    "recipe": "lofi",
+    "grade": "none",
+    "title": "Deep Work Music \u2013 Track Mode | Carrera GT Night Studio | 2 Hours",
+    "tag": "ceo-2026-12-19",
+    "car": "Porsche Carrera GT",
+    "color": "chalk grey",
+    "scene": "studio_before_dawn",
+    "maker": "gemini",
+    "music_style": "lofi_beats",
+    "music_lead": "soft guitar",
+    "music_tempo": "slow",
+    "room": "studio",
+    "title_style": "deep_work",
+    "thumb_style": "word",
+    "word": "Track Mode",
+    "statement": "Close everything but this.",
+    "character": null,
+    "songs": [
+      "Late Asphalt",
+      "Low Lights",
+      "Soft Overpass",
+      "Second Gear",
+      "Low Exit",
+      "Open Signal",
+      "Winter Garage",
+      "Rainy Mile"
+    ]
   }
 ]
