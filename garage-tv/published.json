@@ -2172,5 +2172,36 @@
     "youtube": "NJjIOQnUbYE",
     "short": "jQvkddXt6Ak",
     "short2": "oPrz7fkjGOc"
+  },
+  {
+    "date": "2026-12-20",
+    "photo": "2026-12-20-ferrari-12cilindri.webp",
+    "recipe": "lofi",
+    "grade": "none",
+    "title": "Ferrari 12Cilindri \ud83c\udf19 2 AM Lofi with Wyatt | Beats to Study & Focus | 3 Hours",
+    "tag": "daily-2026-12-20",
+    "car": "Ferrari 12Cilindri",
+    "color": "midnight blue",
+    "scene": "studio_2am",
+    "maker": "gemini",
+    "music_style": "chill_trader",
+    "music_lead": "warm synth pluck",
+    "music_tempo": "slow",
+    "room": "studio",
+    "title_style": "twins",
+    "thumb_style": "clean",
+    "word": "Cruise Control",
+    "statement": "Nobody is coming to do it for you.",
+    "character": "wyatt",
+    "songs": [
+      "Idle Garage",
+      "Empty Lights",
+      "Last Overpass",
+      "Neon Radio",
+      "Low Radio",
+      "Winter Asphalt",
+      "Wet Coffee",
+      "Night Gear"
+    ]
   }
 ]
