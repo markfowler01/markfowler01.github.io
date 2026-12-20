@@ -1623,5 +1623,36 @@
     "youtube": "q3dDiimFd6g",
     "short": "Zdea400RMwM",
     "short2": "8uupHByaARs"
+  },
+  {
+    "date": "2026-12-20",
+    "photo": "2026-12-20-911-dakar.webp",
+    "recipe": "lofi",
+    "grade": "none",
+    "title": "Deep Work Music \u2013 Legacy | 911 Dakar Night Studio | 2 Hours",
+    "tag": "ceo-2026-12-20",
+    "car": "Porsche 911 Dakar",
+    "color": "deep burgundy",
+    "scene": "studio_2am",
+    "maker": "gemini",
+    "music_style": "lofi_beats",
+    "music_lead": "soft guitar",
+    "music_tempo": "upbeat",
+    "room": "studio",
+    "title_style": "deep_work",
+    "thumb_style": "word",
+    "word": "Legacy",
+    "statement": "Consistency beats intensity.",
+    "character": null,
+    "songs": [
+      "Idle Garage",
+      "Empty Lights",
+      "Last Overpass",
+      "Neon Radio",
+      "Low Radio",
+      "Winter Asphalt",
+      "Wet Coffee",
+      "Night Gear"
+    ]
   }
 ]
