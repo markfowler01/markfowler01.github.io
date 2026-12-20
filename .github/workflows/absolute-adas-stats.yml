@@ -1,0 +1,46 @@
+name: Absolute ADAS YouTube numbers
+
+# Reads the channel's view and subscriber counts once a day and saves them to adas-tv/stats.json,
+# which the Absolute ADAS app shows on Marketing > YouTube (Mark, Dec 20). Read only: it posts nothing.
+on:
+  schedule:
+    - cron: '17 15 * * *'     # about 7:17 am Pacific in winter, after the day's video is public
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['adas-tv/stats.py', '.github/workflows/absolute-adas-stats.yml', 'adas-tv/published.json']
+
+permissions:
+  contents: write
+
+concurrency:
+  group: absolute-adas-stats
+  cancel-in-progress: false
+
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: adas-tv
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Read the numbers
+        env:
+          YT_API_KEY: ${{ secrets.YT_API_KEY }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN_ADAS }}
+        run: python adas-tv/stats.py
+      - name: Save them
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add adas-tv/stats.json 2>/dev/null || exit 0
+          git diff --staged --quiet && exit 0
+          git commit -m "Absolute ADAS: YouTube numbers"
+          for i in 1 2 3 4; do git pull --rebase && git push && exit 0; sleep $((i * 10)); done
+          echo "::warning::the numbers did not save this time"
