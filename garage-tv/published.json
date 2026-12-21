@@ -2206,5 +2206,36 @@
     "youtube": "PVuRwhDxkMM",
     "short": "SpNeJZMureU",
     "short2": "fm2UYKCB0-Y"
+  },
+  {
+    "date": "2026-12-21",
+    "photo": "2026-12-21-lexus-lfa.webp",
+    "recipe": "lofi",
+    "grade": "none",
+    "title": "Lexus LFA \ud83c\udf27\ufe0f Rainy Night Lofi with the LoFi Twins | Cozy Beats for Studying & Coding | 3 Hours",
+    "tag": "daily-2026-12-21",
+    "car": "Lexus LFA",
+    "color": "pearl white",
+    "scene": "studio_rain_night",
+    "maker": "gemini",
+    "music_style": "grinder",
+    "music_lead": "felt piano",
+    "music_tempo": "upbeat",
+    "room": "studio",
+    "title_style": "twins",
+    "thumb_style": "clean",
+    "word": "Discipline",
+    "statement": "Drive the work. Don't let it drive you.",
+    "character": "twins",
+    "songs": [
+      "Second Exit",
+      "Velvet Parking",
+      "Velvet Engine",
+      "Empty Lane",
+      "Last Signal",
+      "Rainy Window",
+      "Silver Coffee",
+      "Midnight Shift"
+    ]
   }
 ]
