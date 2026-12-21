@@ -1657,5 +1657,36 @@
     "youtube": "43KiZ6qBzRQ",
     "short": "YyMuU2uUnh0",
     "short2": "cGmt4wKkmuc"
+  },
+  {
+    "date": "2026-12-21",
+    "photo": "2026-12-21-911-gt3-rs.webp",
+    "recipe": "lofi",
+    "grade": "none",
+    "title": "Deep Work Music \u2013 Own It | 911 GT3 RS Night Studio | 2 Hours",
+    "tag": "ceo-2026-12-21",
+    "car": "Porsche 911 GT3 RS",
+    "color": "papaya orange",
+    "scene": "studio_rain_night",
+    "maker": "gemini",
+    "music_style": "deep_focus",
+    "music_lead": "felt piano",
+    "music_tempo": "upbeat",
+    "room": "studio",
+    "title_style": "deep_work",
+    "thumb_style": "word",
+    "word": "Own It",
+    "statement": "Stay hungry.",
+    "character": null,
+    "songs": [
+      "Second Exit",
+      "Velvet Parking",
+      "Velvet Engine",
+      "Empty Lane",
+      "Last Signal",
+      "Rainy Window",
+      "Silver Coffee",
+      "Midnight Shift"
+    ]
   }
 ]
