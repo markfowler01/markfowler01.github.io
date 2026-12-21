@@ -91,6 +91,7 @@ ADAS calibration can be performed by:
 **Web:** https://absoluteadas.com
 **Free tools:**
 - https://absoluteadas.com/audit (calibration denial rebuttal generator)
+- https://absoluteadas.com/ask (free AI assistant for ADAS calibration questions)
 - https://absoluteadas.com/calculator (sublet GP leak calculator)
 - https://absoluteadas.com/brew (daily industry newsletter)
 
