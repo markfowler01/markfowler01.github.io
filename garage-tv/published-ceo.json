@@ -1691,5 +1691,36 @@
     "youtube": "UqmDyWOq4DU",
     "short": "d5TIpeJHx2A",
     "short2": "2gai0SrMg9c"
+  },
+  {
+    "date": "2026-12-22",
+    "photo": "2026-12-22-lotus-evija.webp",
+    "recipe": "lofi",
+    "grade": "none",
+    "title": "Deep Work Music \u2013 CEO Mode | Lotus Evija Night Studio | 2 Hours",
+    "tag": "ceo-2026-12-22",
+    "car": "Lotus Evija",
+    "color": "gloss black",
+    "scene": "studio_city_night",
+    "maker": "gemini",
+    "music_style": "lofi_beats",
+    "music_lead": "electric piano",
+    "music_tempo": "slow",
+    "room": "studio",
+    "title_style": "deep_work",
+    "thumb_style": "word",
+    "word": "CEO Mode",
+    "statement": "Lights off outside. Lights on inside.",
+    "character": null,
+    "songs": [
+      "Second Gear",
+      "Hazy Glow",
+      "Night Skyline",
+      "Midnight Mile",
+      "Slow Drive",
+      "Velvet Showroom",
+      "Silver Tunnel",
+      "Midnight Showroom"
+    ]
   }
 ]
