@@ -1725,5 +1725,36 @@
     "youtube": "5vPgU2EgvRo",
     "short": "O5C6GPrluyQ",
     "short2": "UmcklpbPTAU"
+  },
+  {
+    "date": "2026-12-23",
+    "photo": "2026-12-23-aston-martin-db5.webp",
+    "recipe": "lofi",
+    "grade": "none",
+    "title": "Deep Work Music \u2013 Night Shift | Aston Martin DB5 Night Studio | 2 Hours",
+    "tag": "ceo-2026-12-23",
+    "car": "Aston Martin DB5",
+    "color": "pearl white",
+    "scene": "studio_snow_night",
+    "maker": "gemini",
+    "music_style": "deep_focus",
+    "music_lead": "warm synth pluck",
+    "music_tempo": "slow",
+    "room": "studio",
+    "title_style": "deep_work",
+    "thumb_style": "word",
+    "word": "Night Shift",
+    "statement": "Embrace the suck.",
+    "character": null,
+    "songs": [
+      "Hazy Mile",
+      "Long Mile",
+      "Open Mile",
+      "Low Engine",
+      "Amber Parking",
+      "Silver Radio",
+      "Quiet Parking",
+      "Rainy Tunnel"
+    ]
   }
 ]
