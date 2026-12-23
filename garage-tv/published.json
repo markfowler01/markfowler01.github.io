@@ -2274,5 +2274,36 @@
     "youtube": "ZUC5IqPlpu8",
     "short": "W6w4dA_UAR0",
     "short2": "Oujqeco01Uw"
+  },
+  {
+    "date": "2026-12-23",
+    "photo": "2026-12-23-honda-nsx.webp",
+    "recipe": "lofi",
+    "grade": "none",
+    "title": "Honda NSX (1991) \u2744\ufe0f Snowy Night Lofi with Wyatt | Cozy Beats for Studying & Coding | 3 Hours",
+    "tag": "daily-2026-12-23",
+    "car": "Honda NSX (1991)",
+    "color": "gloss black",
+    "scene": "studio_snow_night",
+    "maker": "gemini",
+    "music_style": "grinder",
+    "music_lead": "soft guitar",
+    "music_tempo": "upbeat",
+    "room": "studio",
+    "title_style": "twins",
+    "thumb_style": "clean",
+    "word": "In The Zone",
+    "statement": "Warm up the engine. Then go.",
+    "character": "wyatt",
+    "songs": [
+      "Hazy Mile",
+      "Long Mile",
+      "Open Mile",
+      "Low Engine",
+      "Amber Parking",
+      "Silver Radio",
+      "Quiet Parking",
+      "Rainy Tunnel"
+    ]
   }
 ]
