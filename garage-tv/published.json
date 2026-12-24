@@ -2308,5 +2308,36 @@
     "youtube": "Zc7FYG9prl0",
     "short": "pL2k42etV-Q",
     "short2": "1KNQDBkrV4c"
+  },
+  {
+    "date": "2026-12-24",
+    "photo": "2026-12-24-shelby-gt500.webp",
+    "recipe": "lofi",
+    "grade": "none",
+    "title": "1967 Shelby GT500 \ud83c\udf32 Forest Night Lofi with the LoFi Twins | 3 Hours",
+    "tag": "daily-2026-12-24",
+    "car": "1967 Shelby GT500",
+    "color": "giallo yellow",
+    "scene": "studio_forest_night",
+    "maker": "gemini",
+    "music_style": "deep_work",
+    "music_lead": "warm synth pluck",
+    "music_tempo": "upbeat",
+    "room": "studio",
+    "title_style": "twins",
+    "thumb_style": "clean",
+    "word": "Legacy",
+    "statement": "Night shift for your future.",
+    "character": "twins",
+    "songs": [
+      "Neon Engine",
+      "Second Asphalt",
+      "Amber Exit",
+      "Velvet Exit",
+      "Neon Hour",
+      "Quiet Tunnel",
+      "Night Overpass",
+      "Hazy Gear"
+    ]
   }
 ]
