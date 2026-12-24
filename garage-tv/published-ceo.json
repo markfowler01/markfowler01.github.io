@@ -1759,5 +1759,36 @@
     "youtube": "uVo-rZyd8rI",
     "short": "2qGLUPbCAys",
     "short2": "mFEaSFBW6zM"
+  },
+  {
+    "date": "2026-12-24",
+    "photo": "2026-12-24-ferrari-12cilindri.webp",
+    "recipe": "lofi",
+    "grade": "none",
+    "title": "Deep Work Music \u2013 Cruise Control | Ferrari 12Cilindri Night Studio | 2 Hours",
+    "tag": "ceo-2026-12-24",
+    "car": "Ferrari 12Cilindri",
+    "color": "gunmetal grey",
+    "scene": "studio_2am",
+    "maker": "gemini",
+    "music_style": "lofi_beats",
+    "music_lead": "warm synth pluck",
+    "music_tempo": "slow",
+    "room": "studio",
+    "title_style": "deep_work",
+    "thumb_style": "word",
+    "word": "Cruise Control",
+    "statement": "Nobody is coming to do it for you.",
+    "character": null,
+    "songs": [
+      "Neon Engine",
+      "Second Asphalt",
+      "Amber Exit",
+      "Velvet Exit",
+      "Neon Hour",
+      "Quiet Tunnel",
+      "Night Overpass",
+      "Hazy Gear"
+    ]
   }
 ]
