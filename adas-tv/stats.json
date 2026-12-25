@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T20:41:09+00:00",
+ "updated": "2026-12-25T20:36:15+00:00",
  "sources": [
   "key",
   "signin"
@@ -7,9 +7,9 @@
  "channel": {
   "id": "UC38LN7ToDHeVjCvXVky3q9w",
   "subscribers": 0,
-  "views": 93,
-  "videos": 26,
-  "watch_minutes": 14,
+  "views": 116,
+  "videos": 28,
+  "watch_minutes": 16,
   "subscribers_gained": 0,
   "subscribers_net": 0
  },
@@ -67,7 +67,7 @@
    "watch_minutes": 0
   },
   "WqBz1t4_wus": {
-   "views": 6,
+   "views": 10,
    "likes": 0,
    "watch_minutes": 0
   },
@@ -76,9 +76,9 @@
    "likes": 0
   },
   "PKzsRIs_NNU": {
-   "views": 12,
+   "views": 13,
    "likes": 1,
-   "watch_minutes": 0
+   "watch_minutes": 1
   },
   "kgTvKLQNN24": {
    "views": 4,
@@ -102,7 +102,8 @@
   },
   "Fa9iv_eMpC0": {
    "views": 4,
-   "likes": 0
+   "likes": 0,
+   "watch_minutes": 0
   },
   "GnHb0mAhsHY": {
    "views": 0,
@@ -110,19 +111,28 @@
    "watch_minutes": 0
   },
   "kDzCWctvac8": {
-   "views": 2,
+   "views": 3,
    "likes": 0
   },
   "wCz0ABHy3mI": {
-   "views": 11,
-   "likes": 0
+   "views": 13,
+   "likes": 0,
+   "watch_minutes": 1
   },
   "uvFKOIxrvz8": {
    "views": 0,
    "likes": 0
   },
   "vxBNNMu-XSU": {
-   "views": 1,
+   "views": 5,
+   "likes": 0
+  },
+  "n4jjs7BtU2Q": {
+   "views": 0,
+   "likes": 0
+  },
+  "crj9OfwlZps": {
+   "views": 0,
    "likes": 0
   }
  }
