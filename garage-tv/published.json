@@ -2342,5 +2342,36 @@
     "youtube": "fYwuQK65KBg",
     "short": "NUatkg0w51o",
     "short2": "yVzwVKEGy9U"
+  },
+  {
+    "date": "2026-12-25",
+    "photo": "2026-12-25-amg-g63.webp",
+    "recipe": "lofi",
+    "grade": "none",
+    "title": "Mercedes-AMG G63 \ud83c\udf19 2 AM Lofi with Kyleighanne | Cozy Beats for Studying & Coding | 3 Hours",
+    "tag": "daily-2026-12-25",
+    "car": "Mercedes-AMG G63",
+    "color": "candy apple red",
+    "scene": "studio_2am",
+    "maker": "gemini",
+    "music_style": "grinder",
+    "music_lead": "electric piano",
+    "music_tempo": "upbeat",
+    "room": "studio",
+    "title_style": "twins",
+    "thumb_style": "clean",
+    "word": "Empire",
+    "statement": "Stack small wins.",
+    "character": "kyleighanne",
+    "songs": [
+      "Second Asphalt",
+      "Open Radio",
+      "Winter Hour",
+      "Velvet Window",
+      "Amber Radio",
+      "Neon Detour",
+      "Long Tires",
+      "Silver Garage"
+    ]
   }
 ]
