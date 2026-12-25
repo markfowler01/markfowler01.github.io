@@ -1793,5 +1793,36 @@
     "youtube": "GEnbJRrhlvA",
     "short": "mYshzJeq_us",
     "short2": "5EMkAXXFiQs"
+  },
+  {
+    "date": "2026-12-25",
+    "photo": "2026-12-25-lexus-lfa.webp",
+    "recipe": "lofi",
+    "grade": "none",
+    "title": "Deep Work Music \u2013 Discipline | Lexus LFA Night Studio | 2 Hours",
+    "tag": "ceo-2026-12-25",
+    "car": "Lexus LFA",
+    "color": "giallo yellow",
+    "scene": "studio_rain_night",
+    "maker": "gemini",
+    "music_style": "deep_focus",
+    "music_lead": "felt piano",
+    "music_tempo": "upbeat",
+    "room": "studio",
+    "title_style": "deep_work",
+    "thumb_style": "word",
+    "word": "Discipline",
+    "statement": "The garage is quiet. Your goals aren't.",
+    "character": null,
+    "songs": [
+      "Second Asphalt",
+      "Open Radio",
+      "Winter Hour",
+      "Velvet Window",
+      "Amber Radio",
+      "Neon Detour",
+      "Long Tires",
+      "Silver Garage"
+    ]
   }
 ]
