@@ -1827,5 +1827,36 @@
     "youtube": "JUV6NuvvxTA",
     "short": "kyhtY1J3SqU",
     "short2": "XNaQ0FsecOM"
+  },
+  {
+    "date": "2026-12-26",
+    "photo": "2026-12-26-911-carrera-rs-2-7.webp",
+    "recipe": "lofi",
+    "grade": "none",
+    "title": "Deep Work Music \u2013 Night Run | 911 Carrera RS 2.7 Night Studio | 2 Hours",
+    "tag": "ceo-2026-12-26",
+    "car": "Porsche 911 Carrera RS 2.7",
+    "color": "deep burgundy",
+    "scene": "studio_before_dawn",
+    "maker": "gemini",
+    "music_style": "deep_focus",
+    "music_lead": "warm synth pluck",
+    "music_tempo": "slow",
+    "room": "studio",
+    "title_style": "deep_work",
+    "thumb_style": "word",
+    "word": "Night Run",
+    "statement": "The city sleeps. You build.",
+    "character": null,
+    "songs": [
+      "Hazy Skyline",
+      "Hazy Engine",
+      "Night Detour",
+      "Night Exit",
+      "Wet Signal",
+      "Empty Parking",
+      "Last Skyline",
+      "Last Mile"
+    ]
   }
 ]
