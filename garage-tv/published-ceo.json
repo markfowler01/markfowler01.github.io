@@ -1861,5 +1861,36 @@
     "youtube": "WYYXOun3mwY",
     "short": "8bpiALsC9XM",
     "short2": "qkIcuKvm-Es"
+  },
+  {
+    "date": "2026-12-27",
+    "photo": "2026-12-27-honda-nsx.webp",
+    "recipe": "lofi",
+    "grade": "none",
+    "title": "Deep Work Music \u2013 Dark Mode | Honda NSX Night Studio | 2 Hours",
+    "tag": "ceo-2026-12-27",
+    "car": "Honda NSX (1991)",
+    "color": "rosso red",
+    "scene": "studio_snow_night",
+    "maker": "gemini",
+    "music_style": "deep_focus",
+    "music_lead": "soft guitar",
+    "music_tempo": "upbeat",
+    "room": "studio",
+    "title_style": "deep_work",
+    "thumb_style": "word",
+    "word": "Dark Mode",
+    "statement": "Warm up the engine. Then go.",
+    "character": null,
+    "songs": [
+      "Wet Lights",
+      "Open Detour",
+      "Soft Signal",
+      "Midnight Garage",
+      "Winter Window",
+      "Warm Radio",
+      "Neon Parking",
+      "Hazy Tunnel"
+    ]
   }
 ]
