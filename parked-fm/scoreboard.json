@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27 11:39 UTC",
+  "updated": "2026-12-28 11:28 UTC",
   "names": {
     "gemini": "Nano Banana",
     "openai": "ChatGPT",
@@ -8,8 +8,8 @@
   "board": {
     "all": {
       "gemini": {
-        "videos": 70,
-        "counted": 69,
+        "videos": 71,
+        "counted": 70,
         "avg_views": 2
       },
       "openai": {
@@ -25,8 +25,8 @@
     },
     "music": {
       "gemini": {
-        "videos": 64,
-        "counted": 63,
+        "videos": 65,
+        "counted": 64,
         "avg_views": 2
       },
       "openai": {
@@ -59,10 +59,10 @@
     }
   },
   "channel": {
-    "date": "2026-12-27",
+    "date": "2026-12-28",
     "subscribers": 2,
-    "views": 1290,
-    "videos": 224,
+    "views": 1293,
+    "videos": 227,
     "watch_hours": 33.5
   },
   "goals": {
@@ -509,21 +509,41 @@
       "views": 1290,
       "videos": 224,
       "watch_hours": 33.5
+    },
+    {
+      "date": "2026-12-28",
+      "subscribers": 2,
+      "views": 1293,
+      "videos": 227,
+      "watch_hours": 33.5
     }
   ],
   "videos": [
     {
-      "date": "2026-12-27",
-      "title": "Koenigsegg Jesko \ud83c\udf27\ufe0f Rainy Night Lofi with the LoFi Twins | 3 Hours",
+      "date": "2026-12-28",
+      "title": "Aston Martin DBS \ud83c\udf03 City Night Lofi with Kyleighanne | 3 Hours",
       "maker": "gemini",
       "kind": "music",
-      "youtube": "okxZQwV5ReA",
+      "youtube": "tegAt2mSHuw",
       "views": null,
       "likes": null,
       "short_views": null,
       "short2_views": null,
       "subscribers": 0,
       "public": false
+    },
+    {
+      "date": "2026-12-27",
+      "title": "Koenigsegg Jesko \ud83c\udf27\ufe0f Rainy Night Lofi with the LoFi Twins | 3 Hours",
+      "maker": "gemini",
+      "kind": "music",
+      "youtube": "okxZQwV5ReA",
+      "views": 0,
+      "likes": 0,
+      "short_views": 1,
+      "short2_views": 0,
+      "subscribers": 0,
+      "public": true
     },
     {
       "date": "2026-12-26",
@@ -533,8 +553,8 @@
       "youtube": "t8gR5Efnfis",
       "views": 0,
       "likes": 0,
-      "short_views": 0,
-      "short2_views": 0,
+      "short_views": 2,
+      "short2_views": 2,
       "subscribers": 0,
       "public": true
     },
@@ -546,7 +566,7 @@
       "youtube": "lSZg2Zqec5c",
       "views": 0,
       "likes": 0,
-      "short_views": 3,
+      "short_views": 4,
       "short2_views": 1,
       "subscribers": 0,
       "public": true
