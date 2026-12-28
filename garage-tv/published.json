@@ -2444,5 +2444,36 @@
     "youtube": "okxZQwV5ReA",
     "short": "VCBvlR3QSZA",
     "short2": "GAF6u61e5Dw"
+  },
+  {
+    "date": "2026-12-28",
+    "photo": "2026-12-28-aston-martin-dbs.webp",
+    "recipe": "lofi",
+    "grade": "none",
+    "title": "Aston Martin DBS \ud83c\udf03 City Night Lofi with Kyleighanne | 3 Hours",
+    "tag": "daily-2026-12-28",
+    "car": "Aston Martin DBS",
+    "color": "matte grey",
+    "scene": "studio_city_night",
+    "maker": "gemini",
+    "music_style": "grinder",
+    "music_lead": "warm synth pluck",
+    "music_tempo": "upbeat",
+    "room": "studio",
+    "title_style": "twins",
+    "thumb_style": "clean",
+    "word": "Overdrive",
+    "statement": "Every session is a vote for who you're becoming.",
+    "character": "kyleighanne",
+    "songs": [
+      "Idle Drive",
+      "Warm Detour",
+      "Winter Lane",
+      "Neon Engine",
+      "Silver Parking",
+      "Quiet Skyline",
+      "Empty Lane",
+      "Hazy Exit"
+    ]
   }
 ]
