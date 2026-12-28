@@ -1895,5 +1895,36 @@
     "youtube": "GCl6wc5SyqU",
     "short": "D-YKhEy2sM4",
     "short2": "SL5hH-WD65Y"
+  },
+  {
+    "date": "2026-12-28",
+    "photo": "2026-12-28-ford-gt.webp",
+    "recipe": "lofi",
+    "grade": "none",
+    "title": "Deep Work Music \u2013 Execute | Ford GT Night Studio | 2 Hours",
+    "tag": "ceo-2026-12-28",
+    "car": "Ford GT",
+    "color": "chalk grey",
+    "scene": "studio_city_night",
+    "maker": "gemini",
+    "music_style": "lofi_beats",
+    "music_lead": "warm synth pluck",
+    "music_tempo": "upbeat",
+    "room": "studio",
+    "title_style": "deep_work",
+    "thumb_style": "word",
+    "word": "Execute",
+    "statement": "Drive the work. Don't let it drive you.",
+    "character": null,
+    "songs": [
+      "Idle Drive",
+      "Warm Detour",
+      "Winter Lane",
+      "Neon Engine",
+      "Silver Parking",
+      "Quiet Skyline",
+      "Empty Lane",
+      "Hazy Exit"
+    ]
   }
 ]
