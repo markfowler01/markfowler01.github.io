@@ -177,6 +177,15 @@ if __name__ == "__main__":
     ap.add_argument("--id")
     ap.add_argument("--sample", action="store_true")
     ap.add_argument("--log", nargs="+", metavar="X", help="TAG ID VIDEO_ID [SHORT_ID]")
+    # YouTube ids can start with a dash (Dec 29: "-vuc3w-D11M"), which argparse takes for an
+    # option: read what follows --log straight from the command line
+    argv = sys.argv[1:]
+    if "--log" in argv:
+        vals = argv[argv.index("--log") + 1:]
+        if len(vals) < 3:
+            ap.error("--log needs TAG ID VIDEO_ID [SHORT_ID]")
+        record(vals[0], vals[1], vals[2], vals[3] if len(vals) > 3 else "")
+        sys.exit(0)
     a = ap.parse_args()
     if a.log:
         tag, qid, video = a.log[:3]
