@@ -1929,5 +1929,36 @@
     "youtube": "oZoSFoMR7Vg",
     "short": "zTSpoMQvaFM",
     "short2": "bhpfYFjp0o4"
+  },
+  {
+    "date": "2026-12-29",
+    "photo": "2026-12-29-amg-g63.webp",
+    "recipe": "lofi",
+    "grade": "none",
+    "title": "Deep Work Music \u2013 Grind Season | AMG G63 Night Studio | 2 Hours",
+    "tag": "ceo-2026-12-29",
+    "car": "Mercedes-AMG G63",
+    "color": "satin black",
+    "scene": "studio_2am",
+    "maker": "gemini",
+    "music_style": "deep_focus",
+    "music_lead": "electric piano",
+    "music_tempo": "upbeat",
+    "room": "studio",
+    "title_style": "deep_work",
+    "thumb_style": "word",
+    "word": "Grind Season",
+    "statement": "Stack small wins.",
+    "character": null,
+    "songs": [
+      "Night Exit",
+      "Empty Window",
+      "Open Engine",
+      "Neon Radio",
+      "Quiet Glow",
+      "Amber Tunnel",
+      "Hazy Glow",
+      "Second Shift"
+    ]
   }
 ]
