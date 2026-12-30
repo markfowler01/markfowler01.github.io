@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ask Absolute ADAS: Free ADAS Calibration Answers for Body Shops</title>
+  <meta name="description" content="Ask an ADAS calibration question and get a straight answer: which calibrations a repair requires, why, and what the car maker says. Free AI assistant built on 50,000+ calibrations of floor experience." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://absoluteadas.com/ask" />
+  <meta property="og:title" content="Ask Absolute ADAS: Free ADAS Calibration Answers" />
+  <meta property="og:description" content="Which calibrations does this repair require, and why? Ask the Absolute ADAS assistant. Free. No sign-up." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://absoluteadas.com/ask" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --orange: #CD4419; --orange-dark: #b33a15;
+      --dark: #0d0d0d; --dark-2: #151515; --dark-3: #1e1e1e;
+      --white: #ffffff; --gray: #999; --light-gray: #ccc;
+    }
+    [hidden] { display: none !important; }
+    body { font-family: 'Inter', sans-serif; background: var(--dark); color: var(--white); font-size: 16px; line-height: 1.6; min-height: 100vh; }
+    .site-nav { position: sticky; top: 0; z-index: 50; display: flex; align-items: center; justify-content: space-between; padding: 14px 32px; background: rgba(13,13,13,.92); backdrop-filter: blur(12px); border-bottom: 1px solid rgba(255,255,255,.06); }
+    .site-nav-logo { display: flex; align-items: center; text-decoration: none; color: var(--white); }
+    .site-nav-links { display: flex; align-items: center; gap: 22px; }
+    .site-nav-links a { color: rgba(255,255,255,.78); font-weight: 600; font-size: 14px; text-decoration: none; transition: color .15s; }
+    .site-nav-links a:hover, .site-nav-links a.active { color: var(--orange); }
+    main { padding: 40px 24px 32px; }
+    .wrap { max-width: 720px; margin: 0 auto; }
+    .brand { font-size: 11px; font-weight: 800; letter-spacing: .22em; color: var(--orange); text-transform: uppercase; margin-bottom: 14px; text-align: center; }
+    h1 { font-family: 'Playfair Display', serif; font-size: clamp(28px, 5vw, 44px); font-weight: 900; line-height: 1.1; margin: 0 0 14px; letter-spacing: -.015em; text-align: center; }
+    h1 em { color: var(--orange); font-style: normal; }
+    .lede { font-size: 17px; color: var(--light-gray); margin: 0 auto 24px; max-width: 580px; line-height: 1.55; text-align: center; }
+
+    .chat { background: var(--dark-2); border: 1px solid rgba(255,255,255,.08); border-radius: 16px; padding: 18px; }
+    .starters { display: grid; gap: 10px; }
+    .starters button { text-align: left; background: var(--dark-3); color: var(--white); border: 1px solid rgba(255,255,255,.1); border-radius: 12px; padding: 14px 16px; font: inherit; font-size: 15px; font-weight: 600; cursor: pointer; min-height: 52px; transition: border-color .15s; }
+    .starters button:hover { border-color: var(--orange); }
+    .thread { display: flex; flex-direction: column; gap: 12px; }
+    .thread:not(:empty) { margin-bottom: 16px; }
+    .msg { border-radius: 14px; padding: 12px 16px; font-size: 15.5px; line-height: 1.6; overflow-wrap: anywhere; }
+    .msg.user { align-self: flex-end; background: var(--orange); max-width: 85%; white-space: pre-wrap; }
+    .msg.bot { background: var(--dark-3); border: 1px solid rgba(255,255,255,.08); }
+    .msg.bot p { margin: 0 0 10px; } .msg.bot p:last-child, .msg.bot ul:last-child, .msg.bot ol:last-child { margin-bottom: 0; }
+    .msg.bot ul, .msg.bot ol { margin: 0 0 10px 22px; } .msg.bot li { margin-bottom: 4px; }
+    .msg.bot a { color: #ff8a5c; font-weight: 700; }
+    .msg.wait { color: var(--gray); }
+    .msg.err { background: rgba(185,28,28,.15); border: 1px solid rgba(248,113,113,.4); color: #fecaca; }
+    .ask-row { display: flex; gap: 10px; align-items: flex-end; margin-top: 16px; }
+    textarea { flex: 1; background: var(--dark); color: var(--white); border: 1.5px solid rgba(255,255,255,.15); border-radius: 12px; padding: 12px 14px; font: inherit; font-size: 16px; resize: none; min-height: 56px; }
+    textarea:focus { outline: none; border-color: var(--orange); }
+    .send { background: var(--orange); color: #fff; border: 0; border-radius: 12px; padding: 0 22px; min-height: 56px; font: inherit; font-weight: 800; font-size: 16px; cursor: pointer; }
+    .send:hover { background: var(--orange-dark); } .send:disabled { opacity: .5; cursor: default; }
+    .reset { background: none; border: 0; color: var(--gray); font: inherit; font-size: 13px; font-weight: 600; cursor: pointer; margin-top: 12px; text-decoration: underline; min-height: 32px; }
+    .fine { font-size: 13px; color: var(--gray); text-align: center; margin: 18px auto 0; max-width: 600px; line-height: 1.55; }
+    .cta { margin-top: 28px; text-align: center; font-size: 15px; color: var(--light-gray); }
+    .cta a { color: var(--orange); font-weight: 800; text-decoration: none; }
+    @media (max-width: 560px) {
+      .site-nav { padding: 12px 18px; } .site-nav-links { gap: 14px; } .site-nav-links a { font-size: 13px; }
+      .site-nav-links a.hide-sm { display: none; }
+      main { padding: 28px 14px; } .chat { padding: 14px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-nav">
+    <a href="/" class="site-nav-logo">
+      <img src="/logo.png" alt="Absolute ADAS" style="height:36px;width:auto;" />
+    </a>
+    <nav class="site-nav-links">
+      <a href="/">Home</a>
+      <a href="/services" class="hide-sm">Calibration Sublet</a>
+      <a href="/audit">Free Audit Tool</a>
+      <a href="/ask" class="active">Ask</a>
+    </nav>
+  </header>
+  <main>
+  <div class="wrap">
+    <div class="brand">Free · AI Assistant by Absolute ADAS</div>
+    <h1>Does this car need a <em>calibration?</em></h1>
+    <p class="lede">Ask it like you would ask a tech. Give the year, make, model and what was repaired. You get the calibration requirements and the reason behind each one.</p>
+
+    <div class="chat">
+      <div class="thread" id="thread" aria-live="polite"></div>
+      <div class="starters" id="starters">
+        <button type="button">2023 Toyota RAV4, front bumper replaced. Which calibrations are required?</button>
+        <button type="button">Does a windshield replacement require a calibration on a Ford F-150?</button>
+        <button type="button">The adjuster says the post-repair scan is included in labor. Is it?</button>
+        <button type="button">What is the difference between a static and a dynamic calibration?</button>
+      </div>
+      <form class="ask-row" id="ask-form">
+        <textarea id="q" rows="2" maxlength="1500" placeholder="Year, make, model and what was repaired…" aria-label="Your question"></textarea>
+        <button class="send" id="send" type="submit">Ask</button>
+      </form>
+      <button class="reset" id="reset" type="button" hidden>Start over</button>
+    </div>
+
+    <p class="fine">This is an AI assistant built on Absolute ADAS field experience. It can be wrong. The OEM repair procedure for the exact vehicle is the final word, so confirm before you write the estimate. Not legal or insurance advice. Do not enter customer names, VINs or claim numbers.</p>
+    <p class="cta">Need it calibrated? Text the estimate to <a href="sms:+18443492327">1-844-FIX-ADAS</a>. Fighting a denial? Use the <a href="/audit">free rebuttal tool</a>.</p>
+  </div>
+  </main>
+
+  <script>
+    const API = 'https://adas-iq-904191467.development.catalystserverless.com/server/adasiq-api/api/public/ask';
+    const thread = document.getElementById('thread'), starters = document.getElementById('starters');
+    const form = document.getElementById('ask-form'), q = document.getElementById('q');
+    const sendBtn = document.getElementById('send'), resetBtn = document.getElementById('reset');
+    let messages = [], busy = false;
+
+    // Answers are shown as text, never as HTML: bold, links and lists are built node by node.
+    function inline(parent, text) {
+      const re = /(\*\*[^*]+\*\*)|(https?:\/\/[^\s)]+[^\s).,;:!?])/g;
+      let last = 0, m;
+      while ((m = re.exec(text))) {
+        if (m.index > last) parent.append(text.slice(last, m.index));
+        if (m[1]) { const b = document.createElement('strong'); b.textContent = m[1].slice(2, -2); parent.append(b); }
+        else { const a = document.createElement('a'); a.href = m[2]; a.textContent = m[2].replace(/^https?:\/\//, ''); a.target = '_blank'; a.rel = 'noopener'; parent.append(a); }
+        last = m.index + m[0].length;
+      }
+      if (last < text.length) parent.append(text.slice(last));
+    }
+    function renderAnswer(el, text) {
+      let list = null;
+      for (const raw of String(text).split('\n')) {
+        const line = raw.trim();
+        if (!line) { list = null; continue; }
+        const bullet = line.match(/^[-*•]\s+(.*)$/), num = line.match(/^\d+[.)]\s+(.*)$/);
+        if (bullet || num) {
+          const tag = bullet ? 'UL' : 'OL';
+          if (!list || list.tagName !== tag) { list = document.createElement(tag); el.append(list); }
+          const li = document.createElement('li'); inline(li, (bullet || num)[1]); list.append(li);
+        } else {
+          list = null;
+          const p = document.createElement('p'); inline(p, line.replace(/^#+\s*/, '')); el.append(p);
+        }
+      }
+    }
+    function bubble(cls, text) {
+      const d = document.createElement('div'); d.className = 'msg ' + cls;
+      if (cls === 'bot') renderAnswer(d, text); else d.textContent = text;
+      thread.append(d); d.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      return d;
+    }
+
+    async function ask(text) {
+      const question = String(text || '').trim();
+      if (!question || busy) return;
+      busy = true; sendBtn.disabled = true; starters.hidden = true; resetBtn.hidden = false;
+      thread.querySelectorAll('.err').forEach(n => n.remove());
+      const next = messages.concat([{ role: 'user', content: question }]);
+      const mine = bubble('user', question); q.value = '';
+      const wait = bubble('wait bot', 'Working on it…');
+      try {
+        // Form-encoded on purpose: a "simple" request, so the browser skips the preflight the gateway cannot answer.
+        const body = new URLSearchParams(); body.append('messages', JSON.stringify(next));
+        const r = await fetch(API, { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body: body.toString() });
+        const d = await r.json().catch(() => ({}));
+        if (!r.ok || !d.ok) throw new Error(d.error || 'Could not answer right now. Try again, or text 1-844-FIX-ADAS.');
+        wait.remove(); messages = next.concat([{ role: 'assistant', content: d.reply }]); bubble('bot', d.reply);
+      } catch (e) {
+        wait.remove(); mine.remove(); q.value = question;   // the question goes back in the box, not lost
+        bubble('err', e.message && !/failed to fetch|networkerror|load failed/i.test(e.message) ? e.message : 'Could not reach the assistant. Check your connection and try again, or text 1-844-FIX-ADAS.');
+      } finally { busy = false; sendBtn.disabled = false; q.focus({ preventScroll: true }); }
+    }
+
+    form.addEventListener('submit', e => { e.preventDefault(); ask(q.value); });
+    q.addEventListener('keydown', e => { if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); ask(q.value); } });
+    starters.addEventListener('click', e => { if (e.target.tagName === 'BUTTON') ask(e.target.textContent); });
+    resetBtn.addEventListener('click', () => { if (busy) return; messages = []; thread.replaceChildren(); starters.hidden = false; resetBtn.hidden = true; q.value = ''; });
+  </script>
+</body>
+</html>
