@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29 02:12 UTC",
+  "updated": "2026-12-30 11:26 UTC",
   "names": {
     "gemini": "Nano Banana",
     "openai": "ChatGPT",
@@ -8,7 +8,7 @@
   "board": {
     "all": {
       "gemini": {
-        "videos": 72,
+        "videos": 73,
         "counted": 72,
         "avg_views": 2
       },
@@ -25,7 +25,7 @@
     },
     "music": {
       "gemini": {
-        "videos": 66,
+        "videos": 67,
         "counted": 66,
         "avg_views": 2
       },
@@ -59,9 +59,9 @@
     }
   },
   "channel": {
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "subscribers": 2,
-    "views": 1294,
+    "views": 1331,
     "videos": 230,
     "watch_hours": 33.5
   },
@@ -523,9 +523,29 @@
       "views": 1294,
       "videos": 230,
       "watch_hours": 33.5
+    },
+    {
+      "date": "2026-12-30",
+      "subscribers": 2,
+      "views": 1331,
+      "videos": 230,
+      "watch_hours": 33.5
     }
   ],
   "videos": [
+    {
+      "date": "2026-12-30",
+      "title": "Chevrolet Corvette ZR1 \u2744\ufe0f Snowy Night Lofi with the LoFi Twins | 3 Hours",
+      "maker": "gemini",
+      "kind": "music",
+      "youtube": "gW5Cj2rADo0",
+      "views": null,
+      "likes": null,
+      "short_views": null,
+      "short2_views": null,
+      "subscribers": 0,
+      "public": false
+    },
     {
       "date": "2026-12-29",
       "title": "Lamborghini Aventador SVJ \ud83c\udf19 2 AM Lofi with Wyatt | Cozy Beats for Studying & Coding | 3 Hours",
@@ -534,8 +554,8 @@
       "youtube": "SJbV6OGAGO0",
       "views": 0,
       "likes": 0,
-      "short_views": 0,
-      "short2_views": 0,
+      "short_views": 12,
+      "short2_views": 4,
       "subscribers": 0,
       "public": true
     },
@@ -547,8 +567,8 @@
       "youtube": "tegAt2mSHuw",
       "views": 0,
       "likes": 0,
-      "short_views": 5,
-      "short2_views": 1,
+      "short_views": 14,
+      "short2_views": 10,
       "subscribers": 0,
       "public": true
     },
@@ -560,8 +580,8 @@
       "youtube": "okxZQwV5ReA",
       "views": 0,
       "likes": 0,
-      "short_views": 1,
-      "short2_views": 0,
+      "short_views": 9,
+      "short2_views": 7,
       "subscribers": 0,
       "public": true
     },
@@ -610,7 +630,7 @@
       "maker": "gemini",
       "kind": "music",
       "youtube": "Zc7FYG9prl0",
-      "views": 2,
+      "views": 4,
       "likes": 0,
       "short_views": 2,
       "short2_views": 0,
