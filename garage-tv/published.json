@@ -2512,5 +2512,36 @@
     "youtube": "SJbV6OGAGO0",
     "short": "Xt6GyfHyHx4",
     "short2": "l7pMtJZTFMc"
+  },
+  {
+    "date": "2026-12-30",
+    "photo": "2026-12-30-corvette-zr1.webp",
+    "recipe": "lofi",
+    "grade": "none",
+    "title": "Chevrolet Corvette ZR1 \u2744\ufe0f Snowy Night Lofi with the LoFi Twins | 3 Hours",
+    "tag": "daily-2026-12-30",
+    "car": "Chevrolet Corvette ZR1",
+    "color": "sunset orange",
+    "scene": "studio_snow_night",
+    "maker": "gemini",
+    "music_style": "deep_work",
+    "music_lead": "soft guitar",
+    "music_tempo": "upbeat",
+    "room": "studio",
+    "title_style": "twins",
+    "thumb_style": "clean",
+    "word": "Dark Mode",
+    "statement": "Comfort can wait. The work can't.",
+    "character": "twins",
+    "songs": [
+      "Hazy Coffee",
+      "Hazy Lane",
+      "Quiet Coffee",
+      "Amber Hour",
+      "Neon Gear",
+      "Quiet Skyline",
+      "Quiet Radio",
+      "Midnight Gear"
+    ]
   }
 ]
