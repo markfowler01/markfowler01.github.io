@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30 11:26 UTC",
+  "updated": "2026-12-31 11:22 UTC",
   "names": {
     "gemini": "Nano Banana",
     "openai": "ChatGPT",
@@ -8,8 +8,8 @@
   "board": {
     "all": {
       "gemini": {
-        "videos": 73,
-        "counted": 72,
+        "videos": 74,
+        "counted": 73,
         "avg_views": 2
       },
       "openai": {
@@ -25,8 +25,8 @@
     },
     "music": {
       "gemini": {
-        "videos": 67,
-        "counted": 66,
+        "videos": 68,
+        "counted": 67,
         "avg_views": 2
       },
       "openai": {
@@ -59,10 +59,10 @@
     }
   },
   "channel": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "subscribers": 2,
-    "views": 1331,
-    "videos": 230,
+    "views": 1372,
+    "videos": 236,
     "watch_hours": 33.5
   },
   "goals": {
@@ -530,21 +530,41 @@
       "views": 1331,
       "videos": 230,
       "watch_hours": 33.5
+    },
+    {
+      "date": "2026-12-31",
+      "subscribers": 2,
+      "views": 1372,
+      "videos": 236,
+      "watch_hours": 33.5
     }
   ],
   "videos": [
     {
-      "date": "2026-12-30",
-      "title": "Chevrolet Corvette ZR1 \u2744\ufe0f Snowy Night Lofi with the LoFi Twins | 3 Hours",
+      "date": "2026-12-31",
+      "title": "Nissan Skyline GT-R R34 \ud83c\udf05 Before Dawn Lofi with Kyleighanne | Beats to Study & Focus | 3 Hours",
       "maker": "gemini",
       "kind": "music",
-      "youtube": "gW5Cj2rADo0",
+      "youtube": "OAE0pZ3XFxM",
       "views": null,
       "likes": null,
       "short_views": null,
       "short2_views": null,
       "subscribers": 0,
       "public": false
+    },
+    {
+      "date": "2026-12-30",
+      "title": "Chevrolet Corvette ZR1 \u2744\ufe0f Snowy Night Lofi with the LoFi Twins | 3 Hours",
+      "maker": "gemini",
+      "kind": "music",
+      "youtube": "gW5Cj2rADo0",
+      "views": 0,
+      "likes": 0,
+      "short_views": 38,
+      "short2_views": 4,
+      "subscribers": 0,
+      "public": true
     },
     {
       "date": "2026-12-29",
@@ -554,7 +574,7 @@
       "youtube": "SJbV6OGAGO0",
       "views": 0,
       "likes": 0,
-      "short_views": 12,
+      "short_views": 13,
       "short2_views": 4,
       "subscribers": 0,
       "public": true
@@ -567,8 +587,8 @@
       "youtube": "tegAt2mSHuw",
       "views": 0,
       "likes": 0,
-      "short_views": 14,
-      "short2_views": 10,
+      "short_views": 16,
+      "short2_views": 11,
       "subscribers": 0,
       "public": true
     },
@@ -682,7 +702,7 @@
       "maker": "gemini",
       "kind": "music",
       "youtube": "NJjIOQnUbYE",
-      "views": 0,
+      "views": 1,
       "likes": 0,
       "short_views": 4,
       "short2_views": 2,
