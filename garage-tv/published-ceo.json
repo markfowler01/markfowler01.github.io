@@ -1997,5 +1997,36 @@
     "youtube": "d-Htg6Cf56M",
     "short": "o8zvnyaJ73k",
     "short2": "xBCufpIqmlY"
+  },
+  {
+    "date": "2026-12-31",
+    "photo": "2026-12-31-koenigsegg-jesko.webp",
+    "recipe": "lofi",
+    "grade": "none",
+    "title": "Deep Work Music \u2013 Stay Ready | Koenigsegg Jesko Night Studio | 2 Hours",
+    "tag": "ceo-2026-12-31",
+    "car": "Koenigsegg Jesko",
+    "color": "liquid silver",
+    "scene": "studio_forest_night",
+    "maker": "gemini",
+    "music_style": "deep_focus",
+    "music_lead": "felt piano",
+    "music_tempo": "upbeat",
+    "room": "studio",
+    "title_style": "deep_work",
+    "thumb_style": "word",
+    "word": "Stay Ready",
+    "statement": "Phone down. Mind on.",
+    "character": null,
+    "songs": [
+      "Open Showroom",
+      "Second Detour",
+      "Amber Rev",
+      "Velvet Window",
+      "Quiet Signal",
+      "Quiet Coffee",
+      "Soft Drive",
+      "Warm Gear"
+    ]
   }
 ]
