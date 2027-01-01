@@ -2031,5 +2031,36 @@
     "youtube": "rWmBkD48CNw",
     "short": "zTEeCdKW31Q",
     "short2": "DZzWD_zYjeY"
+  },
+  {
+    "date": "2027-01-01",
+    "photo": "2027-01-01-rolls-royce-spectre.webp",
+    "recipe": "lofi",
+    "grade": "none",
+    "title": "Deep Work Music \u2013 Overdrive | Rolls-Royce Spectre Night Studio | 2 Hours",
+    "tag": "ceo-2027-01-01",
+    "car": "Rolls-Royce Spectre",
+    "color": "papaya orange",
+    "scene": "studio_city_night",
+    "maker": "gemini",
+    "music_style": "deep_focus",
+    "music_lead": "warm synth pluck",
+    "music_tempo": "upbeat",
+    "room": "studio",
+    "title_style": "deep_work",
+    "thumb_style": "word",
+    "word": "Overdrive",
+    "statement": "Every session is a vote for who you're becoming.",
+    "character": null,
+    "songs": [
+      "Midnight Lane",
+      "Quiet Lights",
+      "Long Tires",
+      "Hazy Parking",
+      "Amber Engine",
+      "Long Drive",
+      "Rainy Skyline",
+      "Hazy Asphalt"
+    ]
   }
 ]
