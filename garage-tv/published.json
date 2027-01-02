@@ -2614,5 +2614,36 @@
     "youtube": "YncPygtTAJ4",
     "short": "vKNNLX8CmeM",
     "short2": "z2RQ-jMZ1Nk"
+  },
+  {
+    "date": "2027-01-02",
+    "photo": "2027-01-02-amg-gt-black-series.webp",
+    "recipe": "lofi",
+    "grade": "none",
+    "title": "Mercedes-AMG GT Black Series \ud83c\udf19 2 AM Lofi with the LoFi Twins | Beats to Study & Focus | 3 Hours",
+    "tag": "daily-2027-01-02",
+    "car": "Mercedes-AMG GT Black Series",
+    "color": "deep purple",
+    "scene": "studio_2am",
+    "maker": "gemini",
+    "music_style": "chill_trader",
+    "music_lead": "soft guitar",
+    "music_tempo": "upbeat",
+    "room": "studio",
+    "title_style": "twins",
+    "thumb_style": "clean",
+    "word": "Apex",
+    "statement": "Slow is smooth. Smooth is fast.",
+    "character": "twins",
+    "songs": [
+      "Wet Skyline",
+      "Quiet Overpass",
+      "Silver Gear",
+      "Empty Window",
+      "Silver Window",
+      "Silver Glow",
+      "Neon Mile",
+      "Night Engine"
+    ]
   }
 ]
