@@ -2065,5 +2065,36 @@
     "youtube": "zThenkIdJWo",
     "short": "auLoJw-Ip5I",
     "short2": "YDsCFEWC2MI"
+  },
+  {
+    "date": "2027-01-02",
+    "photo": "2027-01-02-aventador-svj.webp",
+    "recipe": "lofi",
+    "grade": "none",
+    "title": "Deep Work Music \u2013 Clarity | Aventador SVJ Night Studio | 2 Hours",
+    "tag": "ceo-2027-01-02",
+    "car": "Lamborghini Aventador SVJ",
+    "color": "british racing green",
+    "scene": "studio_snow_night",
+    "maker": "gemini",
+    "music_style": "lofi_beats",
+    "music_lead": "soft guitar",
+    "music_tempo": "slow",
+    "room": "studio",
+    "title_style": "deep_work",
+    "thumb_style": "word",
+    "word": "Clarity",
+    "statement": "You don't need a good day. You need a done day.",
+    "character": null,
+    "songs": [
+      "Wet Skyline",
+      "Quiet Overpass",
+      "Silver Gear",
+      "Empty Window",
+      "Silver Window",
+      "Silver Glow",
+      "Neon Mile",
+      "Night Engine"
+    ]
   }
 ]
